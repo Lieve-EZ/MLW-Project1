@@ -1,0 +1,7 @@
+{
+  "selected_model": "random_forest",
+  "selection_rule": "lowest out-of-fold RMSE",
+  "validation_rmse_inr": 11375.39746052241,
+  "holdout_rows": 864,
+  "model_file_saved": false
+}

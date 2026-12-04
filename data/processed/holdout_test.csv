@@ -1,0 +1,865 @@
+BHK,Rent,Size,Area Type,Area Locality,City,Furnishing Status,Tenant Preferred,Bathroom,Point of Contact,Floor Level,Total Floors,Floor Type
+2,17000,1050,Carpet Area,Old Nallakunta,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Agent,3.0,3.0,Regular
+2,8000,800,Super Area,Mahadevapura,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+1,6000,1200,Carpet Area,Lakshmipura,Bangalore,Furnished,Bachelors,1,Contact Owner,3.0,5.0,Regular
+3,25000,1000,Super Area,"Everest Apartment, Kalkaji",Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+1,10500,520,Super Area,Semmancheri,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+1,6000,600,Super Area,Choodasandra,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+1,9000,500,Super Area,KPHB Road,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,4.0,4.0,Regular
+2,17500,1000,Carpet Area,"Dodda Banaswadi, Banaswadi",Bangalore,Unfurnished,Family,2,Contact Owner,1.0,3.0,Regular
+1,8000,200,Carpet Area,kst chattarpur Apartments,Delhi,Unfurnished,Bachelors,1,Contact Agent,2.0,4.0,Regular
+2,15000,1200,Super Area,Medahalli,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,4500,600,Super Area,Kolathur,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+1,6500,325,Carpet Area,"Unicorn Global Arena, Naigaon East",Mumbai,Unfurnished,Family,1,Contact Agent,7.0,16.0,Regular
+2,20000,1180,Super Area,C V Raman Nagar,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+1,22000,270,Super Area,Mahim West,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,14.0,23.0,Regular
+2,20000,800,Super Area,Janakpuri,Delhi,Furnished,Bachelors/Family,1,Contact Owner,2.0,5.0,Regular
+2,20000,1000,Carpet Area,Patparganj,Delhi,Semi-Furnished,Bachelors,2,Contact Agent,2.0,4.0,Regular
+2,15000,1150,Super Area,Suchitra Circle,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,5.0,Regular
+2,12000,570,Carpet Area,"Perungalathur, Chennai Bypass Road",Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,33500,700,Carpet Area,"Yogi Hills, Mulund West",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,4.0,7.0,Regular
+1,8000,400,Super Area,"Lingarajapuram, Lingarajapuram, Hennur Main Road",Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,8000,530,Super Area,Baghajatin,Kolkata,Semi-Furnished,Family,1,Contact Owner,2.0,3.0,Regular
+2,12000,840,Super Area,Medahalli,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,12000,550,Super Area,"Padmarao Nagar, Hyderabad-Karimnagar Highway",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,13000,70,Super Area,"IGNOU Road, Saket",Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+4,55000,2000,Carpet Area,Dwarka sec 19,Delhi,Semi-Furnished,Bachelors/Family,3,Contact Agent,2.0,4.0,Regular
+1,3800,500,Carpet Area,Nalta,Kolkata,Unfurnished,Bachelors,1,Contact Owner,1.0,3.0,Regular
+6,35000,3400,Super Area,Rampally,Hyderabad,Unfurnished,Bachelors/Family,7,Contact Owner,0.0,2.0,Ground
+2,14000,800,Carpet Area,Santoshpur - EM Bypass,Kolkata,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,22000,700,Super Area,Rohini Sector 7,Delhi,Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,15000,650,Carpet Area,Old Washermanpet,Chennai,Unfurnished,Bachelors,2,Contact Owner,1.0,2.0,Regular
+1,3500,200,Super Area,Baguihati,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,-1.0,4.0,Upper basement
+3,35000,950,Carpet Area,Karol Bagh,Delhi,Furnished,Bachelors,2,Contact Agent,1.0,4.0,Regular
+1,30000,330,Carpet Area,Malad East,Mumbai,Furnished,Family,1,Contact Agent,13.0,40.0,Regular
+2,32000,900,Carpet Area,Lajpat Nagar,Delhi,Furnished,Bachelors/Family,2,Contact Agent,0.0,4.0,Ground
+1,3500,180,Super Area,"Ganesh Nagar, Tilak Nagar",Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,13000,1100,Super Area,"Hyder Nagar, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+3,45000,950,Carpet Area,IC Colony,Mumbai,Unfurnished,Bachelors/Family,3,Contact Agent,15.0,17.0,Regular
+1,16500,600,Carpet Area,"Kr Garden-Murugeshpalya, Murugeshpalya, Airport Road",Bangalore,Unfurnished,Bachelors,1,Contact Agent,4.0,5.0,Regular
+2,14000,840,Super Area,"Krishna Nagar-Chromepet, Chromepet",Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+1,12500,250,Super Area,"Inder Puri Block A, Inder Puri",Delhi,Furnished,Bachelors/Family,1,Contact Owner,1.0,5.0,Regular
+2,7500,850,Super Area,Anakaputhur,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,5500,500,Super Area,"Baishnabghata Patuli Township, Patuli",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+3,25000,96,Super Area,Rohini Sector 11,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,5.0,Regular
+3,25000,1500,Super Area,Arumbakkam,Chennai,Unfurnished,Bachelors/Family,2,Contact Agent,1.0,2.0,Regular
+1,6000,700,Super Area,"VIP Nagar, E M Bypass",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,18000,90,Super Area,Mahaveer Nagar,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+3,20000,1250,Super Area,Qutub Shahi Tombs,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,6.0,Regular
+2,14000,909,Super Area,Mahindra World City,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,5.0,14.0,Regular
+3,160000,2000,Carpet Area,"Flora Heights, Andheri West",Mumbai,Furnished,Family,3,Contact Agent,-1.0,30.0,Upper basement
+1,6500,500,Super Area,Aduru,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,5.0,Regular
+1,8000,300,Super Area,Allwyn Colony,Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+1,60000,650,Super Area,"Siddhivinayak, Bandra West",Mumbai,Unfurnished,Bachelors,1,Contact Agent,4.0,7.0,Regular
+1,3500,350,Super Area,Najafgarh,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,5000,1000,Carpet Area,Hindmotor,Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+2,9000,200,Super Area,BHEL,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,7.0,Regular
+2,7000,400,Carpet Area,chatana,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,8000,650,Super Area,"Garia Station, Garia",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,18000,1000,Super Area,Janakpuri Block B1,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+3,35000,1650,Carpet Area,Kondapur,Hyderabad,Semi-Furnished,Family,3,Contact Owner,5.0,5.0,Regular
+1,7000,500,Super Area,Varanasi,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,17000,800,Carpet Area,Rohini Sector 24,Delhi,Unfurnished,Bachelors/Family,2,Contact Agent,2.0,4.0,Regular
+2,9500,900,Super Area,Ambattur,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+3,8000,700,Carpet Area,"Halisahar Station Road, Kanchrapara",Kolkata,Unfurnished,Family,2,Contact Owner,0.0,3.0,Ground
+2,6000,660,Super Area,Behala,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,24000,600,Super Area,Mulund West,Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,5.0,Regular
+1,15000,700,Super Area,Varthur,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,7000,400,Super Area,T Dasarahalli,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,23000,1000,Super Area,"Banjara Hills, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,-1.0,3.0,Upper basement
+3,12000,1000,Super Area,E M Bypass,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+1,7000,150,Super Area,Musheerabad,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+1,10000,500,Super Area,Nagarabhavi,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,14000,500,Super Area,Shivaji Nagar,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,10000,600,Carpet Area,Sadhanadhapuram,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,16000,1100,Super Area,Bannerghatta Main Road,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,15000,1100,Carpet Area,Horamavu,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,4.0,Regular
+2,7500,100,Super Area,Amberpet,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+1,50000,400,Carpet Area,"Hiranandani Regent Hill, Hiranandani Gardens",Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Agent,10.0,22.0,Regular
+2,12000,1080,Super Area,"Habsiguda, NH 2 2",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,10000,600,Super Area,Talaghattapura,Bangalore,Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,28000,518,Carpet Area,Bhandup West,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Owner,5.0,12.0,Regular
+2,10000,1285,Super Area,"Malakpet, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,9000,700,Super Area,"Bikasipura, kanakapura Road",Bangalore,Furnished,Bachelors/Family,1,Contact Owner,0.0,4.0,Ground
+2,9800,1200,Super Area,Medavakkam,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+2,10500,700,Super Area,Ponniammanmedu,Chennai,Semi-Furnished,Family,2,Contact Owner,2.0,3.0,Regular
+2,15000,1068,Carpet Area,"Kamakoti Nagar, Pallikaranai",Chennai,Semi-Furnished,Family,2,Contact Owner,1.0,2.0,Regular
+1,13000,300,Super Area,Malad West,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,7.0,Ground
+2,20000,900,Super Area,"Himayath Nagar, NH 7",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,26000,390,Carpet Area,"Greenfields CHS, Andheri East",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,-1.0,7.0,Upper basement
+1,3500,600,Super Area,"Kundrathur, Pallavaram Kundrathur Main Road",Chennai,Unfurnished,Bachelors,1,Contact Owner,0.0,1.0,Ground
+3,29000,2000,Super Area,"Manikonda, Hyderabad",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,4.0,Regular
+2,9000,740,Super Area,Chitlapakkam,Chennai,Unfurnished,Family,2,Contact Owner,1.0,2.0,Regular
+2,8000,890,Carpet Area,new panvel,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,4.0,4.0,Regular
+2,12500,750,Super Area,Neelasandra,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+1,10000,1300,Carpet Area,Khanapur,Hyderabad,Furnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+2,100000,1200,Super Area,Mount Mary,Mumbai,Furnished,Bachelors/Family,2,Contact Agent,6.0,11.0,Regular
+2,10000,1200,Super Area,"Beeramguda, Ramachandra Puram, NH 9",Hyderabad,Unfurnished,Bachelors,2,Contact Owner,2.0,2.0,Regular
+1,6000,500,Super Area,RTC Cross Road,Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,25000,1100,Super Area,"Action Area 1, Rajarhat Newtown",Kolkata,Furnished,Bachelors,2,Contact Agent,2.0,2.0,Regular
+4,180000,1750,Carpet Area,Andheri West,Mumbai,Semi-Furnished,Bachelors,4,Contact Agent,9.0,31.0,Regular
+2,20000,700,Super Area,Toli Chowki,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,7.0,Regular
+3,15000,1200,Super Area,Tollygunge,Kolkata,Unfurnished,Bachelors/Family,3,Contact Owner,1.0,2.0,Regular
+3,22000,1500,Super Area,"Rajendra Nagar, Outer Ring Road",Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,4.0,5.0,Regular
+4,25000,1000,Super Area,"Narsingi, Outer Ring Road",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,15.0,20.0,Regular
+1,25000,490,Super Area,Bhandup East,Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Owner,7.0,8.0,Regular
+1,6500,700,Super Area,Hosakerehalli,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+2,39000,1283,Super Area,Gachibowli,Hyderabad,Unfurnished,Bachelors,2,Contact Agent,5.0,34.0,Regular
+2,10500,500,Carpet Area,Laxmi Nagar,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,3.0,Regular
+2,17000,840,Super Area,"Bolarum, Medchal Road",Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,3.0,5.0,Regular
+2,12500,940,Super Area,Kazhipattur,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,10.0,19.0,Regular
+3,22000,1100,Carpet Area,"East Of Ngef Layout, Bennigana Halli",Bangalore,Semi-Furnished,Family,2,Contact Owner,2.0,4.0,Regular
+2,11000,1200,Super Area,Bandlaguda Jagir,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,6500,550,Super Area,Kaikhali,Kolkata,Unfurnished,Bachelors/Family,1,Contact Agent,0.0,1.0,Ground
+2,9000,1100,Super Area,"Vanasthalipuram, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+2,50000,900,Carpet Area,Yashodham,Mumbai,Furnished,Family,2,Contact Agent,1.0,8.0,Regular
+2,18500,1000,Super Area,"Kotla Mubarakpur, South Extension",Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,25000,1150,Super Area,Madhapur,Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+3,14000,1800,Carpet Area,"TTK Nagar, Tambaram",Chennai,Semi-Furnished,Family,3,Contact Owner,0.0,2.0,Ground
+2,8000,690,Super Area,New Malakpet,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,24000,850,Super Area,Mylapore,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,5000,500,Super Area,Sangam Vihar,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+3,18000,850,Carpet Area,"Sangati Colony, Netaji Nagar",Kolkata,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,1.0,Regular
+2,9500,850,Carpet Area,Raghavendra Layout,Bangalore,Semi-Furnished,Bachelors,1,Contact Owner,1.0,2.0,Regular
+2,15000,1130,Super Area,whitefield,Bangalore,Unfurnished,Family,2,Contact Owner,0.0,4.0,Ground
+1,6000,500,Carpet Area,Rodamestri Nagar,Hyderabad,Unfurnished,Bachelors,1,Contact Owner,1.0,3.0,Regular
+2,7500,450,Carpet Area,Laxmi Nagar,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,5.0,Regular
+2,80000,750,Carpet Area,Bandra West,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,15.0,18.0,Regular
+3,20000,1450,Super Area,"Rethibowli, Mehdipatnam",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+3,25000,1500,Super Area,Serilingampally,Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,4.0,Regular
+2,13000,900,Super Area,Chhattarpur,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+1,4000,400,Super Area,Borabanda,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+2,11000,65,Super Area,New Ashok Nagar,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,4.0,Ground
+3,60000,1050,Carpet Area,"Veena Signature, Borivali West",Mumbai,Unfurnished,Bachelors,3,Contact Agent,12.0,13.0,Regular
+1,4700,250,Super Area,Kaikhali,Kolkata,Furnished,Bachelors/Family,1,Contact Owner,2.0,2.0,Regular
+3,25000,1400,Super Area,"Kaggadasapura, Indira nagar",Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Agent,1.0,7.0,Regular
+2,14000,1050,Carpet Area,Attapur,Hyderabad,Semi-Furnished,Bachelors,2,Contact Owner,2.0,5.0,Regular
+2,25000,1100,Carpet Area,Seshadripuram,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,5.0,Regular
+1,35000,450,Super Area,Goregaon West,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,7.0,Regular
+2,85000,1200,Carpet Area,"Crescent Bay T3, Bhoiwada",Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,36.0,45.0,Regular
+3,47000,1550,Carpet Area,Vasant Kunj,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Agent,0.0,3.0,Ground
+1,16000,400,Carpet Area,Lajpat Nagar,Delhi,Furnished,Bachelors/Family,1,Contact Agent,2.0,4.0,Regular
+2,12000,1000,Super Area,Uttam Nagar,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,12000,800,Super Area,"Btm Layout Stage 2, BTM Layout",Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,8000,200,Carpet Area,kst chattarpur Apartments,Delhi,Unfurnished,Bachelors,1,Contact Agent,2.0,4.0,Regular
+3,55000,1350,Carpet Area,"Ekta Meadows, Borivali East",Mumbai,Furnished,Bachelors/Family,3,Contact Agent,11.0,28.0,Regular
+2,14000,1100,Carpet Area,Old Mahabalipuram Road,Chennai,Semi-Furnished,Family,2,Contact Agent,17.0,20.0,Regular
+2,18000,1188,Super Area,"Hegde Nagar, R.K.Hegde Nagar",Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+2,12000,900,Super Area,Tollygunge,Kolkata,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,25500,950,Super Area,Dhanukar Wadi,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Owner,0.0,4.0,Ground
+2,36000,650,Carpet Area,"Keshav Srishti, Bhandup West",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,10.0,12.0,Regular
+3,28000,1281,Super Area,Banaswadi,Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Owner,2.0,4.0,Regular
+2,16000,1600,Super Area,Old Alwal,Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,1.0,2.0,Regular
+2,10500,558,Carpet Area,Tollygunge,Kolkata,Unfurnished,Bachelors/Family,2,Contact Agent,3.0,3.0,Regular
+2,12000,500,Super Area,"Guddadahalli, Mysore Road",Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,5500,385,Carpet Area,"Manibhadra Avenue, Morya Nagar",Mumbai,Unfurnished,Family,1,Contact Agent,3.0,9.0,Regular
+2,12000,1050,Super Area,Bandlaguda Jagir,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+1,7500,630,Super Area,"Sumit Greendale, Chikhal Dongari",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,3.0,12.0,Regular
+2,18500,650,Carpet Area,"Swayam Apartment, Poonam Gardens",Mumbai,Unfurnished,Family,2,Contact Agent,3.0,12.0,Regular
+2,12000,900,Super Area,Keelkattalai,Chennai,Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+3,35000,1956,Super Area,"Miyapur, NH 9",Hyderabad,Semi-Furnished,Bachelors,3,Contact Owner,1.0,9.0,Regular
+1,40000,390,Carpet Area,Parel,Mumbai,Unfurnished,Bachelors/Family,1,Contact Agent,4.0,12.0,Regular
+2,8000,600,Super Area,Suraram,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,7500,410,Super Area,Ghitorni,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+2,18000,1000,Carpet Area,"Uppal, NH 2 2",Hyderabad,Semi-Furnished,Bachelors,2,Contact Owner,0.0,2.0,Ground
+2,10000,70,Super Area,Shakarpur,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,10000,1200,Super Area,Upperpally,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+1,9300,450,Carpet Area,Paschim Vihar Block A6,Delhi,Semi-Furnished,Bachelors,1,Contact Agent,1.0,4.0,Regular
+1,8000,450,Carpet Area,Channasandra,Bangalore,Unfurnished,Bachelors,1,Contact Owner,2.0,3.0,Regular
+3,15000,1500,Super Area,RTC Colony-Chandanagar,Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,3.0,5.0,Regular
+2,13000,1000,Super Area,"Chetpet, PH Road",Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,12000,1200,Super Area,Kempapura Agrahara,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,18000,600,Super Area,Bagha Jatin Pally,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+3,30000,1893,Super Area,Begur Road,Bangalore,Semi-Furnished,Bachelors,4,Contact Agent,0.0,18.0,Ground
+2,14500,900,Carpet Area,"Panchanan Tola, Thakurpukur",Kolkata,Unfurnished,Bachelors,2,Contact Owner,1.0,4.0,Regular
+2,10000,600,Super Area,"Mohan Garden, Razapur Khurd",Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,5.0,Regular
+2,55000,750,Carpet Area,Chandivali,Mumbai,Furnished,Bachelors/Family,2,Contact Agent,5.0,8.0,Regular
+2,7500,800,Carpet Area,Bonhooghly,Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+1,45000,450,Carpet Area,"Rose Queen, Old Khar",Mumbai,Furnished,Bachelors/Family,1,Contact Agent,7.0,10.0,Regular
+3,20000,1200,Super Area,Bansdroni,Kolkata,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,3.0,Regular
+1,9500,800,Super Area,"Yousufguda, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,11000,800,Super Area,Ram nagar,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+1,10000,600,Super Area,Jubilee Hills,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,4.0,Ground
+1,32000,420,Carpet Area,Chembur,Mumbai,Semi-Furnished,Family,2,Contact Agent,1.0,3.0,Regular
+3,100000,1250,Carpet Area,"Panch Ritu, Chandivali",Mumbai,Furnished,Bachelors/Family,3,Contact Agent,6.0,18.0,Regular
+3,30000,2000,Carpet Area,rgl bungalows,Chennai,Furnished,Bachelors/Family,3,Contact Owner,1.0,1.0,Regular
+3,18000,900,Super Area,Rajajinagar,Bangalore,Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,18000,900,Carpet Area,Garia,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+1,5500,400,Super Area,Hongasandra,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,9000,920,Super Area,Moula Ali,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,4.0,Regular
+1,6500,450,Carpet Area,Garden City University,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,9500,700,Super Area,Jadavpur,Kolkata,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,32000,450,Carpet Area,Goregaon West,Mumbai,Unfurnished,Bachelors,2,Contact Agent,10.0,18.0,Regular
+4,13000,1200,Carpet Area,Tollygunge,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+1,7500,500,Super Area,"Janachaitanya colony, Hyderabad Expressway",Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,10000,300,Carpet Area,Keshtopur,Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,1.0,Ground
+3,29000,1800,Carpet Area,"Saini Enclave, Anand Vihar",Delhi,Semi-Furnished,Bachelors/Family,3,Contact Agent,2.0,4.0,Regular
+3,10000,1000,Carpet Area,"Kelambakkam, Old Mahabalipuram Road",Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,8.0,Regular
+3,15000,1100,Carpet Area,Prashanth Nagar,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,10.0,Regular
+2,10000,1000,Carpet Area,Natunhat,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+3,17000,1450,Super Area,Rayasandra,Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Owner,0.0,2.0,Ground
+3,160000,1197,Carpet Area,"Aristo Pearl Residency, Prabhadevi",Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,18.0,26.0,Regular
+2,38000,150,Carpet Area,Malviya Nagar,Delhi,Unfurnished,Bachelors/Family,2,Contact Agent,0.0,4.0,Ground
+2,8000,550,Super Area,"Perungalathur, Chennai Bypass Road",Chennai,Unfurnished,Bachelors,1,Contact Owner,1.0,3.0,Regular
+1,12000,300,Super Area,Gachibowli,Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,9000,60,Super Area,Mehrauli,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,12000,500,Super Area,"Saidabad Colony, Sayeedabad",Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,14000,1000,Super Area,Thanisandra,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,25000,450,Carpet Area,Goregaon West,Mumbai,Semi-Furnished,Bachelors,2,Contact Agent,5.0,7.0,Regular
+2,13000,786,Super Area,"Villivakkam, Jawaharlal Nehru Road",Chennai,Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,12000,1200,Carpet Area,mahindra city,Chennai,Unfurnished,Family,3,Contact Owner,1.0,1.0,Regular
+2,14000,1000,Super Area,Kanathur Reddikuppam,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+3,85000,890,Carpet Area,"Oberoi Splendor, JVLR-Jogeshwari Vikhroli Link Road",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,4.0,27.0,Regular
+4,120000,1600,Carpet Area,"Anant Bhoomi, Mahavir Nagar",Mumbai,Unfurnished,Family,4,Contact Agent,9.0,29.0,Regular
+3,77000,1100,Carpet Area,"Auris Serenity, Adarsh Nagar",Mumbai,Unfurnished,Bachelors/Family,4,Contact Agent,16.0,21.0,Regular
+2,12000,560,Carpet Area,Tambaram East,Chennai,Semi-Furnished,Family,2,Contact Owner,0.0,1.0,Ground
+3,28000,900,Carpet Area,"Panchsheel Vihar, Sheikh Sarai",Delhi,Unfurnished,Bachelors,2,Contact Owner,2.0,4.0,Regular
+2,6000,700,Super Area,Barasat-Barrackpore Road,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,57000,625,Carpet Area,"Panch Complex, Powai",Mumbai,Furnished,Bachelors,2,Contact Agent,9.0,18.0,Regular
+1,7500,150,Carpet Area,Choolaimedu,Chennai,Unfurnished,Bachelors,1,Contact Owner,1.0,3.0,Regular
+2,12000,600,Super Area,Btm Layout,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,6500,400,Super Area,"Vivek Nagar, Garfa",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+1,14000,270,Carpet Area,Poisar,Mumbai,Unfurnished,Bachelors,1,Contact Owner,6.0,7.0,Regular
+2,10500,1100,Super Area,"Ananda Puram, Jeevan Bima Nagar",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+3,21000,1360,Super Area,whitefield,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+1,5500,400,Super Area,"Ramanthapur, NH 2 2",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Builder,1.0,2.0,Regular
+3,15000,1150,Carpet Area,Pallavaram,Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,2.0,Regular
+1,35000,490,Carpet Area,Mukund Nagar,Mumbai,Furnished,Bachelors/Family,1,Contact Agent,1.0,6.0,Regular
+2,40000,600,Carpet Area,Tilak Nagar - Harbour Line,Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,15.0,20.0,Regular
+4,10000,100,Super Area,Old Nallakunta,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+3,15000,10,Carpet Area,"Ghatkesar, NH 2 2",Hyderabad,Furnished,Bachelors/Family,3,Contact Owner,1.0,1.0,Regular
+3,16000,1200,Carpet Area,"Baishnabghata, Garia",Kolkata,Unfurnished,Bachelors/Family,2,Contact Agent,0.0,2.0,Ground
+2,13000,900,Super Area,Puppalaguda,Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,14000,1100,Carpet Area,K R Puram,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+3,20000,1200,Carpet Area,"Haridevpur, Paschim Putiary",Kolkata,Semi-Furnished,Bachelors,2,Contact Owner,0.0,1.0,Ground
+1,20000,625,Super Area,Dahisar East,Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Owner,10.0,12.0,Regular
+1,7000,400,Super Area,Medavakkam,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,7000,50,Super Area,Dwarka Sector 14,Delhi,Furnished,Bachelors/Family,1,Contact Owner,2.0,5.0,Regular
+2,26000,1027,Super Area,Karapakkam,Chennai,Semi-Furnished,Bachelors,2,Contact Agent,15.0,19.0,Regular
+2,25000,1100,Carpet Area,"Jagadish Nagar, Kaggadasapura",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,10.0,Regular
+3,180000,1600,Carpet Area,"Island City Centre, Dadar TT Circle",Mumbai,Semi-Furnished,Bachelors/Family,4,Contact Agent,17.0,60.0,Regular
+3,40000,1350,Carpet Area,Safdarjung Enclave,Delhi,Semi-Furnished,Bachelors,3,Contact Agent,2.0,3.0,Regular
+2,25000,1000,Super Area,"Tagore Park, Kasba",Kolkata,Furnished,Bachelors/Family,2,Contact Owner,1.0,1.0,Regular
+2,54500,758,Carpet Area,"L&T Emerald Isle, Chandivali",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,12.0,24.0,Regular
+2,18000,800,Carpet Area,Salt Lake City,Kolkata,Unfurnished,Bachelors,2,Contact Agent,0.0,4.0,Ground
+3,150000,1330,Carpet Area,"Oberoi Esquire, Goregaon East",Mumbai,Semi-Furnished,Bachelors/Family,4,Contact Agent,12.0,45.0,Regular
+2,8000,75,Super Area,Chhattarpur,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+2,8000,700,Super Area,"Sakher Bazar, Purba Barisha",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+3,23382,1500,Super Area,"Alkapur Township, Manikonda, Outer Ring Road",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,1.0,Regular
+1,59000,470,Carpet Area,"Lodha New Cuffe Parade, Bhakti Park",Mumbai,Semi-Furnished,Bachelors,1,Contact Agent,26.0,42.0,Regular
+1,33000,550,Carpet Area,"Supreme Divine Light CHS, Chakala",Mumbai,Unfurnished,Bachelors/Family,1,Contact Agent,0.0,4.0,Ground
+3,70000,850,Super Area,Chembur,Mumbai,Unfurnished,Bachelors,3,Contact Agent,5.0,8.0,Regular
+1,3500,25,Super Area,Burari,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+3,22000,1500,Super Area,Petbasheerabad,Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,3.0,6.0,Regular
+2,15000,1080,Super Area,Anupuram Colony,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,11000,650,Super Area,Kodambakkam,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+2,15000,900,Carpet Area,"Venkatpura, HSR Layout",Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+3,10000,800,Carpet Area,"Arobindo Pally, Paschim Putiary",Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+2,23000,600,Super Area,"Devinagar, Outer Ring Road",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,5.0,Regular
+3,25000,2210,Super Area,"Nallagandla, Serilingampally",Hyderabad,Semi-Furnished,Family,3,Contact Owner,4.0,5.0,Regular
+1,8000,150,Super Area,B.Narayanapura,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,16000,1000,Super Area,Kodambakkam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,12000,933,Super Area,Kompally,Hyderabad,Unfurnished,Bachelors,2,Contact Owner,2.0,5.0,Regular
+3,36000,1500,Super Area,Choolaimedu,Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,2.0,3.0,Regular
+1,11000,450,Carpet Area,"Murugeshpalya, Airport Road",Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Agent,1.0,4.0,Regular
+3,32000,1250,Carpet Area,"Chanda Naik Nagar, Madhapur",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,5.0,6.0,Regular
+1,24000,370,Carpet Area,"Kanakia Sanskruti, Thakur Complex",Mumbai,Semi-Furnished,Family,1,Contact Agent,5.0,8.0,Regular
+2,7000,1000,Super Area,Rajarhat,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+2,28000,80,Super Area,Janakpuri,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+1,24000,710,Super Area,Salt Lake City Sector 1,Kolkata,Furnished,Bachelors,1,Contact Agent,1.0,1.0,Regular
+3,31000,1700,Super Area,"Electronics City Phase 1, Electronic City",Bangalore,Furnished,Family,3,Contact Owner,6.0,9.0,Regular
+2,15000,700,Super Area,Dwarka,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+3,25000,1100,Super Area,"Regent Estate, Bijoygarh",Kolkata,Unfurnished,Bachelors/Family,3,Contact Owner,2.0,3.0,Regular
+3,13000,100,Super Area,"Viswas Park, Matiala",Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+3,14500,1107,Carpet Area,sspdl Mayfair,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,4.0,Regular
+2,17000,1000,Super Area,Mogappair East,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+2,16000,800,Super Area,Thiruvanmiyur,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+3,100000,1080,Carpet Area,Santacruz West,Mumbai,Unfurnished,Bachelors/Family,3,Contact Agent,5.0,8.0,Regular
+3,15000,1250,Super Area,"Sakher Bazar, Purba Barisha",Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,88000,800,Carpet Area,"Kanakia Paris, Bandra Kurla Complex",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,5.0,20.0,Regular
+3,12000,1100,Super Area,Rabindrapally Kestopur,Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+2,30000,450,Carpet Area,Sethi floor nihal vihar,Delhi,Furnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+2,8000,800,Super Area,"Modi Paradise, Hayathnagar, Hyderabad",Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,1.0,6.0,Regular
+2,37000,685,Carpet Area,Mulund West,Mumbai,Semi-Furnished,Bachelors,2,Contact Agent,10.0,18.0,Regular
+1,8000,600,Super Area,"Pragathi Nagar, Kukatpally",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+2,35000,1200,Carpet Area,Mahatma Gandhi Road,Bangalore,Semi-Furnished,Bachelors,2,Contact Agent,1.0,5.0,Regular
+2,8000,1000,Super Area,"Saroornagar, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,8.0,Regular
+2,8500,450,Carpet Area,"Suriyammapet, Saidapet",Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,70000,700,Carpet Area,Santacruz West,Mumbai,Semi-Furnished,Bachelors,2,Contact Agent,0.0,8.0,Ground
+3,26000,1450,Super Area,"Manikonda, Outer Ring Road",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,4.0,Regular
+3,15000,1422,Super Area,Adibatla,Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,4.0,7.0,Regular
+2,15000,1000,Super Area,Mehdipatnam,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+1,32000,1050,Carpet Area,"Banjara Hills, NH 9",Hyderabad,Furnished,Bachelors,1,Contact Agent,2.0,3.0,Regular
+2,7000,800,Super Area,Thakurpukur,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,28000,850,Carpet Area,"Nanja Reddy Colony, Jeevan Bima Nagar",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,6.0,Regular
+3,20000,1850,Super Area,Kompally,Hyderabad,Semi-Furnished,Family,2,Contact Owner,1.0,5.0,Regular
+2,12000,850,Super Area,Munnekollal,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+1,5000,500,Carpet Area,Bata Nagar,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+2,22000,1040,Carpet Area,"Janak Park, Hari Nagar",Delhi,Semi-Furnished,Bachelors,3,Contact Owner,1.0,2.0,Regular
+2,16000,1250,Super Area,Kasba,Kolkata,Unfurnished,Bachelors/Family,2,Contact Agent,0.0,1.0,Ground
+2,8000,600,Super Area,Nagadevana Halli,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+1,6000,300,Super Area,Nagarbhavi,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,15000,800,Super Area,J P Nagar,Bangalore,Furnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+1,15000,650,Carpet Area,Kambar Colony,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,35000,900,Carpet Area,Lajpat Nagar 1,Delhi,Unfurnished,Bachelors/Family,2,Contact Agent,0.0,4.0,Ground
+3,18000,1450,Carpet Area,"Miyapur, NH 9",Hyderabad,Semi-Furnished,Family,3,Contact Owner,1.0,5.0,Regular
+2,30000,1800,Super Area,"Karkardooma, Anand Vihar",Delhi,Semi-Furnished,Bachelors,2,Contact Agent,0.0,2.0,Ground
+2,10000,850,Super Area,"Jyothi Nagar, Dooravani Nagar",Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+3,68000,890,Carpet Area,"Kanakia Rainforest, Marol",Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,11.0,19.0,Regular
+1,8000,400,Carpet Area,Laxmi Nagar,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Agent,1.0,4.0,Regular
+3,85000,850,Super Area,Sion East,Mumbai,Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+3,30000,1300,Carpet Area,Maruthi Sevanagar,Bangalore,Semi-Furnished,Bachelors,3,Contact Agent,2.0,4.0,Regular
+2,14000,717,Super Area,Sholinganallur,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,14000,1100,Super Area,"Survey park, Santoshpur, kolkata",Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,18000,1200,Super Area,Vijayanagar,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+1,22000,500,Super Area,"Madhugiri Society, Chembur",Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,80000,800,Carpet Area,"Hiranandani Castle Rock, Powai",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,7.0,22.0,Regular
+2,12000,647,Super Area,Moti Nagar,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,7500,400,Super Area,Chikkalasandra,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+3,20000,1000,Carpet Area,Salt Lake City Sector 3,Kolkata,Unfurnished,Bachelors,2,Contact Agent,1.0,2.0,Regular
+2,9000,550,Super Area,Hosakerehalli,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+3,35000,1000,Carpet Area,Nizampet,Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,3.0,6.0,Regular
+2,77500,724,Carpet Area,"Sethia Grandeur, Bandra East",Mumbai,Semi-Furnished,Bachelors,2,Contact Agent,19.0,21.0,Regular
+2,40000,753,Carpet Area,"Omkar Ananta, Film City Road",Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,11.0,31.0,Regular
+2,11000,600,Super Area,Electronic City,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,20000,400,Super Area,"Kasturba Niketan, Lajpat Nagar 2",Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,,Regular
+1,8500,600,Carpet Area,Chattarpur Extension,Delhi,Semi-Furnished,Bachelors,1,Contact Owner,1.0,4.0,Regular
+2,18000,850,Carpet Area,Saket,Delhi,Semi-Furnished,Bachelors,2,Contact Agent,1.0,4.0,Regular
+2,13000,650,Super Area,"Kattupakkam, PH Road",Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,36000,620,Carpet Area,Datta Pada,Mumbai,Semi-Furnished,Family,2,Contact Agent,3.0,14.0,Regular
+3,75000,1100,Carpet Area,Chembur,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,4.0,12.0,Regular
+3,8000,106,Super Area,Burari,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,4.0,Ground
+2,16000,1050,Super Area,Basaveshwar Nagar,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,15000,850,Carpet Area,Sreebhumi,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+1,9000,400,Carpet Area,Munnekollal,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+1,15000,270,Carpet Area,chakala andheri east,Mumbai,Unfurnished,Bachelors,2,Contact Owner,15.0,15.0,Regular
+2,14500,1150,Carpet Area,"Zamin Pallavaram, Pallavaram",Chennai,Unfurnished,Bachelors,2,Contact Owner,1.0,1.0,Regular
+2,49000,850,Carpet Area,"Lakshchandi Height, Goregaon East",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,10.0,23.0,Regular
+2,18000,700,Carpet Area,Choolaimedu,Chennai,Unfurnished,Bachelors,2,Contact Agent,1.0,2.0,Regular
+2,40000,700,Super Area,Andheri West,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,6.0,Regular
+1,20000,265,Super Area,Mazgaon,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,6.0,7.0,Regular
+2,8500,750,Carpet Area,Ramchandrapur north,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,22000,1200,Carpet Area,Mahadevapura,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Agent,3.0,5.0,Regular
+2,16000,1080,Carpet Area,Old Nallakunta,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Agent,3.0,5.0,Regular
+1,6000,400,Super Area,"Mangammanapalya, Hosur Road",Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+1,16500,470,Carpet Area,"Kanungos Garden City, Mira Road East",Mumbai,Semi-Furnished,Family,2,Contact Agent,11.0,14.0,Regular
+2,44000,830,Carpet Area,"Sapphire Heights, Lokhandwala Twp",Mumbai,Furnished,Bachelors,2,Contact Agent,2.0,2.0,Regular
+2,25500,1475,Carpet Area,"Royal Lakefront Phase-3 North, JP Nagar Phase 8",Bangalore,Furnished,Bachelors/Family,2,Contact Agent,4.0,9.0,Regular
+2,17500,1400,Super Area,"Miyapur, NH 9",Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,4.0,6.0,Regular
+3,110000,1350,Carpet Area,"Atur Park, Chembur",Mumbai,Semi-Furnished,Bachelors,4,Contact Agent,12.0,20.0,Regular
+1,9000,500,Carpet Area,Mudhaliar layout,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+3,22000,1450,Carpet Area,Old Mahabalipuram Road,Chennai,Furnished,Bachelors/Family,3,Contact Owner,8.0,10.0,Regular
+2,15000,650,Carpet Area,kasba bosepukur,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,50000,820,Carpet Area,"Raheja Heights, BMC Colony Malad East",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,7.0,28.0,Regular
+3,65000,825,Carpet Area,Lokhandwala Complex,Mumbai,Furnished,Family,3,Contact Agent,20.0,22.0,Regular
+1,13000,700,Super Area,Gh society,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+3,18000,1600,Super Area,"Quthbullapur, NH 7",Hyderabad,Furnished,Bachelors/Family,3,Contact Owner,2.0,5.0,Regular
+3,65000,1105,Carpet Area,"Hillcrest, Chakala MIDC",Mumbai,Unfurnished,Bachelors/Family,3,Contact Agent,15.0,19.0,Regular
+2,14000,900,Super Area,K R Puram,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+3,20000,1700,Carpet Area,Thirumazhisai,Chennai,Furnished,Bachelors/Family,6,Contact Owner,0.0,1.0,Ground
+3,55000,932,Super Area,Ghatkopar West,Mumbai,Unfurnished,Bachelors/Family,3,Contact Owner,3.0,8.0,Regular
+2,13000,720,Carpet Area,"Sakthi Nagar, Adambakkam",Chennai,Unfurnished,Family,2,Contact Owner,1.0,2.0,Regular
+1,7000,70,Super Area,Palam,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+2,13000,582,Carpet Area,Lodha casa rio,Mumbai,Furnished,Family,2,Contact Owner,5.0,8.0,Regular
+1,10000,1000,Super Area,K R Puram,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,45000,670,Carpet Area,Chembur,Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,17.0,22.0,Regular
+2,7000,700,Carpet Area,Dum Dum Metro,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Agent,0.0,2.0,Ground
+1,4700,500,Super Area,Chikkabanavara,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+2,50000,600,Carpet Area,"K Raheja Maple Leaf, Powai",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,9.0,11.0,Regular
+2,15000,900,Carpet Area,Salt Lake City Sector 1,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Agent,1.0,2.0,Regular
+1,5000,350,Carpet Area,Thakurpukur,Kolkata,Unfurnished,Bachelors,1,Contact Owner,1.0,1.0,Regular
+2,19500,1140,Super Area,"Miyapur, NH 9",Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,0.0,5.0,Ground
+2,25000,1150,Super Area,"Banjara Hills, NH 9",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,10000,1050,Carpet Area,"Hayathnagar, NH 9",Hyderabad,Unfurnished,Bachelors,2,Contact Owner,4.0,5.0,Regular
+2,36000,1200,Carpet Area,whitefield,Bangalore,Furnished,Bachelors/Family,2,Contact Agent,1.0,4.0,Regular
+2,70000,810,Carpet Area,"Vintage Pearl Apartment, Bandra West",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,4.0,11.0,Regular
+3,31000,1757,Super Area,"Jalahalli, Jalahalli, Outer Ring Road",Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Owner,9.0,10.0,Regular
+3,55000,1800,Carpet Area,Malviya Nagar,Delhi,Unfurnished,Bachelors/Family,3,Contact Agent,1.0,3.0,Regular
+2,7000,700,Super Area,Garia,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,16000,700,Carpet Area,Shadipur,Delhi,Unfurnished,Bachelors,1,Contact Agent,4.0,4.0,Regular
+1,30000,600,Carpet Area,Mulund Railway Station,Mumbai,Furnished,Bachelors/Family,1,Contact Owner,5.0,5.0,Regular
+2,7500,450,Carpet Area,Mahavir Enclave Part 1,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,13000,200,Carpet Area,Puppalaguda,Hyderabad,Unfurnished,Family,2,Contact Owner,3.0,3.0,Regular
+2,75000,700,Carpet Area,Santacruz West,Mumbai,Semi-Furnished,Bachelors,3,Contact Agent,4.0,7.0,Regular
+2,13000,600,Super Area,Medavakkam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,22000,1000,Super Area,"Lake Area, Nungambakkam",Chennai,Semi-Furnished,Family,2,Contact Owner,2.0,3.0,Regular
+3,130000,1500,Carpet Area,Central Avenue Road,Mumbai,Unfurnished,Family,3,Contact Agent,7.0,12.0,Regular
+1,25000,444,Carpet Area,"Srishti Solitaire, Bhandup Industrial Estate",Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,7.0,17.0,Regular
+2,42000,745,Carpet Area,"Akruti Orchid Park, Sakinaka Junction",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,10.0,11.0,Regular
+3,30000,250,Super Area,Mausam Vihar,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,15000,1110,Carpet Area,Subramanyapura,Bangalore,Unfurnished,Bachelors,2,Contact Owner,1.0,2.0,Regular
+2,11000,900,Super Area,"Singasandra, Hosur Road",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,36000,1440,Carpet Area,Chittaranjan Park,Delhi,Semi-Furnished,Bachelors,2,Contact Agent,2.0,3.0,Regular
+2,45000,700,Carpet Area,Goregaon West,Mumbai,Unfurnished,Bachelors,2,Contact Owner,5.0,17.0,Regular
+2,27000,900,Super Area,Mahatama Gandhi Road,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Owner,0.0,4.0,Ground
+2,12000,1000,Super Area,Secunderabad,Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,4.0,5.0,Regular
+2,15000,1000,Carpet Area,Suchitra Circle,Hyderabad,Unfurnished,Bachelors,2,Contact Owner,4.0,5.0,Regular
+1,40000,475,Carpet Area,"Sanghvi Evana, Worli",Mumbai,Unfurnished,Bachelors,1,Contact Agent,18.0,23.0,Regular
+1,5000,500,Super Area,Guttahalli,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,13000,1300,Carpet Area,Sainikpuri,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+2,10000,1200,Super Area,Ramamurthy Nagar,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+2,12000,980,Super Area,Nagole,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+3,24000,1400,Super Area,"Jalahalli, Jalahalli, Outer Ring Road",Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Owner,2.0,4.0,Regular
+1,46000,500,Carpet Area,"Sundar Nagar, Kalina",Mumbai,Furnished,Family,1,Contact Agent,6.0,8.0,Regular
+1,7000,450,Carpet Area,Jalahalli East,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+3,14000,600,Carpet Area,kst chattarpur Apartments,Delhi,Unfurnished,Bachelors,3,Contact Agent,2.0,4.0,Regular
+3,32000,1560,Super Area,"Neknampur, Manikonda, Outer Ring Road",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,6.0,Regular
+2,11500,675,Carpet Area,"Bhagya Nagar Colony, Secunderabad",Hyderabad,Unfurnished,Bachelors,2,Contact Owner,3.0,3.0,Regular
+2,12500,950,Super Area,"Magnolia Prestige, Rajarhat",Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,8500,1000,Carpet Area,"Kattigenahalli, Bellary Road",Bangalore,Unfurnished,Bachelors,2,Contact Agent,1.0,1.0,Regular
+1,10000,400,Carpet Area,"New Garia, Garia",Kolkata,Semi-Furnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+1,17000,550,Super Area,"DDA Rose Apartments, Dwarka Sector 18B",Delhi,Furnished,Bachelors/Family,1,Contact Owner,3.0,3.0,Regular
+2,19000,800,Carpet Area,Thoraipakkam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Agent,1.0,4.0,Regular
+2,6000,960,Super Area,Dum Dum,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,27000,1200,Super Area,"Hennur, Hennur Bagalur Road",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,5.0,Regular
+2,6000,750,Super Area,Behala,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+1,6500,600,Super Area,"Kukatpally, NH 9",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,27000,472,Carpet Area,"Marathon Embryo, Bhandup West",Mumbai,Semi-Furnished,Bachelors,2,Contact Owner,13.0,14.0,Regular
+2,28500,900,Carpet Area,Paschim Vihar,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Agent,0.0,4.0,Ground
+3,180000,1500,Carpet Area,Bandra West,Mumbai,Semi-Furnished,Bachelors,3,Contact Agent,7.0,12.0,Regular
+3,40000,1965,Super Area,"Nallagandla, Serilingampally",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Agent,10.0,14.0,Regular
+3,17000,1250,Super Area,Madipakkam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,12000,1100,Super Area,Prem nagar-Erragadda,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,12000,1200,Super Area,"Perungalathur, Chennai Bypass Road",Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+2,38000,661,Carpet Area,"Runwal Forests, Kanjurmarg West",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,17.0,36.0,Regular
+1,35500,500,Carpet Area,"Mayfair Sonata Greens, Park Site Colony",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,8.0,13.0,Regular
+2,38000,650,Carpet Area,"Nirmal Lifestyle, LBS Marg",Mumbai,Furnished,Family,2,Contact Agent,10.0,16.0,Regular
+2,14000,900,Carpet Area,"Kaggadasapura, Indira nagar",Bangalore,Semi-Furnished,Bachelors,2,Contact Agent,4.0,5.0,Regular
+1,6500,422,Carpet Area,Nalasopara West,Mumbai,Semi-Furnished,Family,2,Contact Agent,9.0,15.0,Regular
+2,12000,905,Super Area,Kanakapura Road,Bangalore,Semi-Furnished,Family,2,Contact Owner,3.0,6.0,Regular
+2,15000,1050,Super Area,Medavakkam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,14000,850,Super Area,Serilingampally,Hyderabad,Semi-Furnished,Family,2,Contact Owner,4.0,6.0,Regular
+1,5000,300,Carpet Area,Kasba,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,25000,1100,Super Area,Masab Tank,Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+1,6500,550,Super Area,Jawahar Nagar,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,2.0,Regular
+2,12000,650,Super Area,"Baishnabghata Patuli Township, Patuli",Kolkata,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+1,34000,656,Super Area,Chembur,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,16.0,23.0,Regular
+3,13500,1100,Super Area,Kudlu Gate,Bangalore,Unfurnished,Family,3,Contact Owner,3.0,5.0,Regular
+3,15000,2200,Super Area,Irumbuliyur,Chennai,Unfurnished,Bachelors,3,Contact Owner,1.0,2.0,Regular
+2,13000,800,Super Area,Jagadgiri Gutta,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,6000,600,Super Area,Barasat,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,5500,500,Super Area,Laggere,Bangalore,Furnished,Bachelors/Family,2,Contact Owner,7.0,10.0,Regular
+1,5500,800,Super Area,Barrackpore,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+3,25000,1480,Super Area,Nizam Colony,Hyderabad,Furnished,Bachelors/Family,3,Contact Owner,2.0,3.0,Regular
+2,22000,1230,Super Area,"Narsingi, Outer Ring Road",Hyderabad,Semi-Furnished,Family,2,Contact Owner,5.0,5.0,Regular
+2,19800,1070,Carpet Area,KPHB Road,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+3,30000,1484,Carpet Area,Porur,Chennai,Semi-Furnished,Bachelors/Family,3,Contact Agent,9.0,12.0,Regular
+3,35000,1700,Carpet Area,Jubilee Hills,Hyderabad,Semi-Furnished,Bachelors,3,Contact Owner,2.0,3.0,Regular
+3,30000,1000,Super Area,"Egmore, PH Road",Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,0.0,2.0,Ground
+3,23000,1000,Carpet Area,Keelkatalai,Chennai,Unfurnished,Bachelors,3,Contact Owner,1.0,3.0,Regular
+2,8000,800,Super Area,Kayarambedu,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,21000,1100,Carpet Area,"Himayath Nagar, NH 7",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Agent,4.0,5.0,Regular
+1,60000,455,Carpet Area,"Sugee Sadan, Dadar West",Mumbai,Unfurnished,Bachelors/Family,1,Contact Agent,18.0,22.0,Regular
+2,45002,600,Carpet Area,"Raheja Vista, Powai",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,9.0,17.0,Regular
+1,4000,300,Super Area,Tiruvottiyur,Chennai,Unfurnished,Bachelors,1,Contact Owner,1.0,2.0,Regular
+2,18000,1300,Super Area,Basavanapura,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+3,13000,1450,Super Area,Bachupally,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,5.0,Regular
+3,22000,1200,Carpet Area,Bommasandra,Bangalore,Unfurnished,Bachelors,2,Contact Owner,4.0,4.0,Regular
+3,27000,1650,Carpet Area,"Thillai Ganga Nagar, Nanganallur",Chennai,Semi-Furnished,Family,3,Contact Owner,2.0,2.0,Regular
+3,20000,773,Carpet Area,Mysore Road,Bangalore,Semi-Furnished,Bachelors,2,Contact Agent,2.0,12.0,Regular
+2,48000,670,Carpet Area,"Velentine Tower, Goregaon East",Mumbai,Semi-Furnished,Family,2,Contact Owner,4.0,16.0,Regular
+1,6000,500,Super Area,Gajularamaram,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,18000,80,Super Area,Rajouri Garden,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+3,170000,1400,Carpet Area,Khar West,Mumbai,Unfurnished,Bachelors/Family,3,Contact Agent,4.0,8.0,Regular
+2,11000,900,Super Area,Pancha Sayar,Kolkata,Semi-Furnished,Bachelors,1,Contact Owner,5.0,5.0,Regular
+1,5000,150,Super Area,Rajarajeshwari Nagar,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,45000,700,Carpet Area,Oshiwara,Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,3.0,7.0,Regular
+2,7500,850,Super Area,Kolapakkam - Vandalur-Kelambakkam Road,Chennai,Semi-Furnished,Bachelors,2,Contact Owner,2.0,2.0,Regular
+2,10000,600,Super Area,Borabanda,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,6000,400,Super Area,Meerpet,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+1,4000,500,Super Area,Almasguda,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,18000,300,Super Area,Kurla West,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,10.0,Regular
+1,24000,650,Super Area,Malad East,Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,15000,1000,Super Area,Velachery,Chennai,Unfurnished,Family,2,Contact Owner,0.0,2.0,Ground
+2,9000,900,Super Area,"Ramanthapur, NH 2 2",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,12000,870,Carpet Area,Ambattur,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+2,10000,60,Super Area,Bindapur,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+1,6000,350,Super Area,"Tambaram, GST Road",Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,10000,1100,Super Area,Kapra,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,4500,475,Super Area,Birati,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,12000,700,Carpet Area,"Chamundeshwari Layout, Arakere",Bangalore,Semi-Furnished,Family,1,Contact Owner,1.0,2.0,Regular
+3,16000,100,Super Area,Hari Nagar,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,3.0,Regular
+1,34999,450,Carpet Area,"HDIL Premier Residences, Kurla West",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,5.0,12.0,Regular
+2,12000,775,Carpet Area,"Murugeshpalya, Airport Road",Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Agent,2.0,3.0,Regular
+1,10000,600,Carpet Area,"Jeevan Bima Nagar, Airport Road",Bangalore,Semi-Furnished,Bachelors,1,Contact Owner,0.0,1.0,Ground
+3,20000,737,Carpet Area,"Ekta Parksville, Virar West",Mumbai,Semi-Furnished,Bachelors,3,Contact Agent,13.0,15.0,Regular
+2,10000,1200,Super Area,Ramamurthy Nagar,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+3,14000,1540,Super Area,Attapur,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,5.0,Regular
+2,17000,1200,Super Area,"Srini kunj Anasuya Enclave, Lingampally, Kachiguda, Hyderabad",Hyderabad,Unfurnished,Bachelors,2,Contact Owner,2.0,4.0,Regular
+3,95000,900,Carpet Area,"Dosti Flamingo, Sewri",Mumbai,Semi-Furnished,Family,3,Contact Agent,4.0,9.0,Regular
+1,5500,50,Carpet Area,Lado Sarai,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+2,12000,1000,Super Area,Behala,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,25000,1100,Super Area,"Alkapur Township, Hyderabad",Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+2,7500,1000,Super Area,Guduvancheri,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,14000,1100,Super Area,"Old Malakpet, NH 9",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,18000,985,Carpet Area,Selaiyur,Chennai,Unfurnished,Bachelors,2,Contact Owner,1.0,4.0,Regular
+2,15000,1280,Super Area,Shamshabad,Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,0.0,1.0,Ground
+2,32000,1150,Super Area,Shalimar bagh,Delhi,Unfurnished,Bachelors,2,Contact Owner,1.0,4.0,Regular
+2,12500,750,Carpet Area,"Sukhpally, Haltu",Kolkata,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+3,50000,1325,Carpet Area,"Challenger Tower, Thakur Village, Kandivali East",Mumbai,Furnished,Bachelors/Family,3,Contact Agent,3.0,28.0,Regular
+1,14500,490,Carpet Area,Ketki Pada,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,12.0,20.0,Regular
+1,57000,500,Carpet Area,"Lodha New Cuffe Parade, Wadala",Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Agent,26.0,44.0,Regular
+1,11000,350,Super Area,Sheikh Sarai,Delhi,Furnished,Bachelors/Family,1,Contact Owner,2.0,5.0,Regular
+1,18000,520,Super Area,T Nagar,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+2,25000,1000,Carpet Area,"Adyar, Sardar Patel Road",Chennai,Semi-Furnished,Bachelors,2,Contact Agent,1.0,2.0,Regular
+1,9000,600,Super Area,"Domalguda, Himayath Nagar, NH 7",Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Agent,1.0,3.0,Regular
+2,30000,1100,Carpet Area,Nandanam Extension,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+2,15000,674,Carpet Area,"Chromepet, GST Road",Chennai,Unfurnished,Bachelors,2,Contact Owner,0.0,3.0,Ground
+2,8500,860,Super Area,Vandalur,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+1,12500,500,Super Area,Seshadripuram,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,18000,1450,Carpet Area,"Jp Nagar Phase 6, J P Nagar, Outer Ring Road",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+1,6000,350,Carpet Area,Laxmi Nagar,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Agent,1.0,4.0,Regular
+3,30000,1000,Carpet Area,Mayur Vihar Phase 1 Extension,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+1,6000,25,Super Area,Hari Nagar Ashram,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,4.0,6.0,Regular
+2,65000,950,Carpet Area,"DB Woods, Gokuldham",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,45.0,Regular
+2,12000,1200,Super Area,Vijayanagar,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,5.0,Ground
+2,17000,600,Carpet Area,"DB Ozone, Mira Road",Mumbai,Unfurnished,Bachelors,2,Contact Owner,7.0,23.0,Regular
+2,9000,600,Super Area,Kapra,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,35000,1000,Super Area,Kalkaji,Delhi,Semi-Furnished,Bachelors,2,Contact Agent,2.0,4.0,Regular
+3,22000,1400,Carpet Area,Aruna Colony,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,6.0,Regular
+1,12000,700,Super Area,Indra Nagar,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,12000,1100,Super Area,Serilingampally,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,5.0,6.0,Regular
+2,8500,650,Super Area,Howrah,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+3,45000,100,Carpet Area,"Mandakini Enclave, Alaknanda",Delhi,Unfurnished,Bachelors,2,Contact Owner,1.0,2.0,Regular
+2,34000,900,Carpet Area,"Challenger Tower, Thakur Village, Kandivali East",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,12.0,25.0,Regular
+1,5500,400,Super Area,Bindapur,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,40000,650,Carpet Area,Mulund West,Mumbai,Furnished,Bachelors/Family,2,Contact Agent,12.0,19.0,Regular
+2,10000,960,Super Area,"Chromepet, GST Road",Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,11500,1000,Super Area,Ayappakkam,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,15000,920,Super Area,Yelahanka,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,4.0,Regular
+2,28000,700,Carpet Area,"Usha Nagar Society, Bhandup West",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,4.0,12.0,Regular
+1,18000,550,Carpet Area,Marathahalli,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Agent,3.0,6.0,Regular
+2,14000,700,Super Area,"Thanikachalam Nagar, Ponniammanmedu",Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+3,22000,1100,Carpet Area,Dumdum Park,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+3,36000,892,Carpet Area,Gautam Nagar,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,10500,800,Super Area,Nagappa Reddy layout-Dooravani Nagar,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,20200,84,Carpet Area,Paschim Vihar,Delhi,Semi-Furnished,Bachelors,2,Contact Agent,2.0,4.0,Regular
+3,16500,1850,Super Area,"Nemilichery, Chromepet",Chennai,Unfurnished,Bachelors,3,Contact Owner,1.0,1.0,Regular
+2,65000,950,Carpet Area,"Vishnu Shivam Tower, Thakur Village, Kandivali East",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,9.0,28.0,Regular
+3,65000,1000,Carpet Area,Chembur,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,5.0,10.0,Regular
+1,32000,430,Carpet Area,"Sion East, Sion Koliwada",Mumbai,Unfurnished,Family,1,Contact Agent,2.0,3.0,Regular
+1,18500,430,Carpet Area,"Gokul Accord, Thakur Complex",Mumbai,Unfurnished,Family,1,Contact Agent,5.0,7.0,Regular
+2,15000,1550,Super Area,"LB Nagar, NH 9",Hyderabad,Furnished,Family,2,Contact Owner,0.0,13.0,Ground
+2,10000,800,Super Area,Madipakkam,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,9000,650,Carpet Area,tollygunge Kabardanga,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,35000,650,Carpet Area,"Riddhi Garden, Film City Road",Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,5.0,8.0,Regular
+1,7500,500,Carpet Area,Hosa Road Junction,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,8500,780,Carpet Area,Airport Area,Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+2,15000,800,Carpet Area,Baguiati,Kolkata,Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+1,18000,400,Carpet Area,indiranagar near bda complex,Bangalore,Unfurnished,Bachelors,1,Contact Agent,0.0,3.0,Ground
+2,8000,550,Super Area,Pallikaranai,Chennai,Unfurnished,Bachelors/Family,1,Contact Agent,1.0,1.0,Regular
+2,9000,600,Super Area,"Subramaniya Swamy Nagar, Valasaravakkam, Arcot Road",Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+3,14000,1350,Super Area,KTR Colony,Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Owner,2.0,5.0,Regular
+2,15000,610,Carpet Area,"RNA Broadway Avenue, Mira Road",Mumbai,Semi-Furnished,Bachelors,1,Contact Owner,0.0,6.0,Ground
+3,90100,975,Carpet Area,Goregaon East,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,29.0,35.0,Regular
+3,16000,1525,Carpet Area,Thalambur,Chennai,Semi-Furnished,Family,3,Contact Owner,6.0,29.0,Regular
+1,23000,440,Carpet Area,in Kandivali West,Mumbai,Semi-Furnished,Bachelors,1,Contact Agent,0.0,4.0,Ground
+1,15000,225,Carpet Area,Shrikrupa Society,Mumbai,Unfurnished,Bachelors,1,Contact Owner,0.0,4.0,Ground
+3,180000,1550,Carpet Area,Lower Parel,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,22.0,24.0,Regular
+1,8500,550,Carpet Area,"Arunachalam Nagar, Madipakkam",Chennai,Unfurnished,Bachelors,2,Contact Owner,0.0,1.0,Ground
+2,14000,800,Super Area,Tiruvottiyur,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,10000,1300,Super Area,Kalikapur,Kolkata,Semi-Furnished,Family,2,Contact Owner,0.0,1.0,Ground
+2,35000,1300,Super Area,Kalkaji,Delhi,Unfurnished,Bachelors,2,Contact Agent,2.0,3.0,Regular
+2,12500,1075,Super Area,Teachers's Colony-Lakshmipuram,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+3,180000,1100,Carpet Area,JVPD Scheme,Mumbai,Furnished,Family,3,Contact Agent,6.0,15.0,Regular
+2,13000,70,Super Area,Vikaspuri,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+1,13000,700,Carpet Area,Panjagutta Colony,Hyderabad,Unfurnished,Bachelors,1,Contact Owner,1.0,3.0,Regular
+1,26000,450,Carpet Area,Kalina,Mumbai,Unfurnished,Bachelors/Family,1,Contact Agent,4.0,8.0,Regular
+2,14000,1200,Carpet Area,Srinivaspura,Bangalore,Semi-Furnished,Family,2,Contact Owner,2.0,3.0,Regular
+1,6000,320,Carpet Area,Sahid Nagar,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,60000,950,Carpet Area,"Green Woods Chkala, Andheri East",Mumbai,Furnished,Bachelors,2,Contact Agent,2.0,8.0,Regular
+1,7000,360,Super Area,J P Nagar,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,14000,800,Super Area,"Keshav Puram, Tri Nagar",Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+2,12000,1050,Super Area,"Uppal, NH 2 2",Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,3.0,4.0,Regular
+1,8500,480,Super Area,"Prakruthi Township, Hennur",Bangalore,Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+3,150000,1250,Carpet Area,Bandra West,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,5.0,8.0,Regular
+2,12000,900,Super Area,Bandlaguda Jagir,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,8500,850,Carpet Area,Dakshineswar,Kolkata,Unfurnished,Bachelors,2,Contact Owner,0.0,1.0,Ground
+3,40000,1900,Carpet Area,"Himayath Nagar, NH 7",Hyderabad,Semi-Furnished,Bachelors/Family,3,Contact Agent,4.0,5.0,Regular
+1,5500,200,Super Area,Pusa Institutional Area,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+1,7500,200,Carpet Area,kst chattarpur Apartments,Delhi,Unfurnished,Bachelors,1,Contact Agent,2.0,4.0,Regular
+2,18000,1000,Super Area,Basaveshwara Layout,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,11000,1250,Super Area,poush,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,10000,750,Carpet Area,Tambaram East,Chennai,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+3,27000,1250,Carpet Area,Chhattarpur Enclave,Delhi,Unfurnished,Bachelors/Family,3,Contact Agent,3.0,4.0,Regular
+2,17000,650,Carpet Area,Chhattarpur Enclave,Delhi,Unfurnished,Bachelors/Family,2,Contact Agent,2.0,4.0,Regular
+1,14000,850,Super Area,Paschim Vihar,Delhi,Semi-Furnished,Bachelors,1,Contact Owner,2.0,4.0,Regular
+1,7500,650,Super Area,"Nemilichery, Chromepet",Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+2,55000,950,Carpet Area,"Valentine Apartments, Gokuldham",Mumbai,Semi-Furnished,Family,2,Contact Agent,7.0,10.0,Regular
+1,6200,400,Super Area,Nagarbhavi,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+3,8000,750,Super Area,"Sakher Bazar, Purba Barisha",Kolkata,Unfurnished,Family,1,Contact Owner,0.0,2.0,Ground
+3,150000,1330,Carpet Area,"Oberoi Esquire, Goregaon East",Mumbai,Semi-Furnished,Family,4,Contact Agent,32.0,59.0,Regular
+3,35000,1460,Carpet Area,Jakkur,Bangalore,Unfurnished,Bachelors,3,Contact Agent,6.0,12.0,Regular
+3,12500,650,Super Area,Chirag Delhi,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,9000,900,Super Area,Attiguppe,Bangalore,Furnished,Family,1,Contact Owner,2.0,4.0,Regular
+3,26000,1550,Carpet Area,"LB Nagar, NH 9",Hyderabad,Unfurnished,Bachelors,2,Contact Owner,4.0,5.0,Regular
+2,90000,777,Carpet Area,"Hiranandani Castle Rock, Hiranandani Gardens",Mumbai,Furnished,Bachelors/Family,2,Contact Agent,19.0,22.0,Regular
+3,75000,1100,Carpet Area,"Sabari Palm View, Chembur",Mumbai,Unfurnished,Family,3,Contact Agent,2.0,13.0,Regular
+2,9500,450,Carpet Area,Laxmi Nagar,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Agent,3.0,4.0,Regular
+3,120000,1379,Carpet Area,Parmanand Wadi,Mumbai,Unfurnished,Bachelors/Family,3,Contact Agent,17.0,27.0,Regular
+2,10000,1015,Super Area,Poonamallee,Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,0.0,2.0,Ground
+1,40000,415,Carpet Area,"Kanakia Rainforest, Andheri East",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,15.0,22.0,Regular
+2,12000,925,Super Area,"Chandanagar, NH 9",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+1,33000,480,Carpet Area,Sion Hospital Colony,Mumbai,Semi-Furnished,Bachelors,2,Contact Agent,2.0,4.0,Regular
+3,50000,1250,Carpet Area,Chittaranjan Park Block B,Delhi,Semi-Furnished,Bachelors/Family,3,Contact Agent,2.0,4.0,Regular
+2,30000,900,Carpet Area,Anna Nagar,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,32000,475,Super Area,Andheri East,Mumbai,Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+1,20000,400,Carpet Area,Lajpat Nagar 4,Delhi,Furnished,Bachelors/Family,1,Contact Agent,3.0,4.0,Regular
+1,7500,600,Carpet Area,"Banashankari Stage 3, Banashankari",Bangalore,Unfurnished,Bachelors,1,Contact Owner,0.0,2.0,Ground
+3,20000,904,Super Area,Gottigere Main Rd,Bangalore,Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+2,10000,1400,Super Area,"Ramachandra Puram, NH 9",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,12000,650,Super Area,Bommanahalli,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+3,16000,900,Super Area,Chennai,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+3,55000,850,Carpet Area,Goregaon West,Mumbai,Unfurnished,Bachelors,3,Contact Agent,6.0,7.0,Regular
+2,60000,630,Carpet Area,Central Area,Mumbai,Unfurnished,Bachelors,2,Contact Agent,11.0,22.0,Regular
+2,8000,1000,Super Area,"Chinar Park, Rajarhat",Kolkata,Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,14000,1200,Carpet Area,Salt Lake City Sector 5,Kolkata,Unfurnished,Bachelors/Family,2,Contact Agent,1.0,2.0,Regular
+2,12000,750,Super Area,Medavakkam,Chennai,Semi-Furnished,Bachelors,2,Contact Owner,0.0,3.0,Ground
+2,7000,500,Super Area,Badarpur,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,15000,70,Super Area,Vasant Kunj,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,5.0,Regular
+1,6800,500,Super Area,Thiruverkkadu,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,20000,110,Super Area,Karawal Nagar,Delhi,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,10500,800,Super Area,Yelahanka New Town,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+1,18000,500,Super Area,"George Town, PH Road",Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+1,9000,650,Super Area,"Basheer Bagh, NH 7",Hyderabad,Furnished,Bachelors/Family,1,Contact Agent,1.0,3.0,Regular
+3,24000,1300,Super Area,Rohini Sector 22,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,22000,800,Carpet Area,"R.A Puram, Mandaiveli",Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+2,6000,600,Super Area,Poonamallee,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,8000,600,Super Area,Electronic City,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+1,15000,420,Carpet Area,Dahisar East,Mumbai,Semi-Furnished,Family,1,Contact Agent,6.0,7.0,Regular
+2,60000,760,Carpet Area,"Kolte Patil Jai Vijay, New Airport Colony",Mumbai,Unfurnished,Family,2,Contact Agent,3.0,11.0,Regular
+3,16500,1100,Super Area,Mominpur,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,25000,900,Super Area,Kammanahalli,Bangalore,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+2,15000,1280,Carpet Area,"Ittamadu, Banashankari, Outer Ring Road",Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,5.0,Ground
+1,8000,700,Carpet Area,Kadugodi,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,16000,600,Super Area,Saidapet,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+3,16000,1200,Super Area,Uttarahalli,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+3,180000,1190,Carpet Area,"L Nagpal Ruby, Turner Road",Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,5.0,12.0,Regular
+3,21000,1450,Super Area,Ajoy Nagar,Kolkata,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+1,8000,400,Super Area,Mannivakkam,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+3,10000,1250,Super Area,Jaffarpore Rifle Range Road,Kolkata,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,13000,1000,Super Area,Whitefield,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,7500,400,Carpet Area,Aya Nagar,Delhi,Semi-Furnished,Bachelors,1,Contact Owner,2.0,3.0,Regular
+2,9000,1200,Carpet Area,"Gandhamguda, Bairagiguda",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,13500,650,Carpet Area,Vijayanagar,Bangalore,Unfurnished,Family,2,Contact Owner,2.0,3.0,Regular
+2,10000,730,Super Area,"Santhosapuram, Medavakkam",Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,10000,810,Super Area,Vijayanagar,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,20000,1000,Super Area,"DDA Devdoot Apartment, Vikaspuri",Delhi,Semi-Furnished,Family,1,Contact Owner,3.0,4.0,Regular
+2,15000,1200,Carpet Area,Varthur,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+2,10000,650,Super Area,Arcot Road Virugambakkam,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,20000,700,Carpet Area,Salt Lake City Sector 2,Kolkata,Semi-Furnished,Bachelors,2,Contact Owner,0.0,1.0,Ground
+3,13000,965,Super Area,Mangadu,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+3,18000,110,Super Area,Tri Nagar,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+1,15500,600,Carpet Area,Kondapur,Hyderabad,Semi-Furnished,Bachelors,1,Contact Agent,-1.0,5.0,Upper basement
+2,13000,800,Carpet Area,Porur,Chennai,Semi-Furnished,Bachelors,1,Contact Owner,0.0,1.0,Ground
+2,65000,935,Super Area,Andheri West,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,7.0,Regular
+3,37000,1200,Super Area,No 309 6th A cross Banashankari 1st stage 2nd block Bangalore 560050,Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Owner,2.0,3.0,Regular
+2,15000,75,Super Area,Adarsh Nagar,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,4.0,5.0,Regular
+2,85000,850,Carpet Area,Bandra West,Mumbai,Furnished,Bachelors,2,Contact Agent,1.0,8.0,Regular
+2,27000,1230,Super Area,Puppalaguda,Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,1.0,6.0,Regular
+2,7000,685,Super Area,Dum Dum Metro,Kolkata,Unfurnished,Bachelors/Family,1,Contact Agent,2.0,3.0,Regular
+2,12500,950,Super Area,"Kachiguda, NH 2 2",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,8.0,Regular
+1,9000,700,Super Area,"Kamakoti Nagar, Pallikaranai",Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,17500,1080,Super Area,Electronic City,Bangalore,Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+1,6000,300,Super Area,Nacharam,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,25000,1200,Carpet Area,Kasi Estate,Chennai,Unfurnished,Bachelors/Family,2,Contact Agent,3.0,4.0,Regular
+3,12000,1100,Super Area,"Shampura, Kaval Byrasandra",Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Owner,6.0,7.0,Regular
+2,16000,1100,Super Area,"Basheer Bagh, NH 7",Hyderabad,Furnished,Family,2,Contact Agent,2.0,5.0,Regular
+2,10000,700,Carpet Area,"Jp Nagar Phase 5, J P Nagar, Outer Ring Road",Bangalore,Semi-Furnished,Bachelors,2,Contact Owner,-2.0,3.0,Lower basement
+1,8000,500,Super Area,Lake Town,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,10000,800,Super Area,Bansdroni,Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,10000,650,Carpet Area,Near Jeyachandran textiles,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,6000,400,Super Area,Kasturi Nagar,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,4.0,5.0,Regular
+1,7000,750,Super Area,Mangadu,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,11500,600,Super Area,J P Nagar,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+2,16000,1100,Super Area,"Jaya Nagar Block 7, Jayanagar",Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+3,35000,1550,Carpet Area,Thiruvanmiyur,Chennai,Semi-Furnished,Bachelors,2,Contact Agent,3.0,4.0,Regular
+1,6500,350,Super Area,Mugalivakkam,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+1,7000,600,Carpet Area,Behala,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,5500,450,Carpet Area,Bisharpara,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+1,7000,400,Super Area,"Saraswathi Nagar-Neelankarai, Neelankarai, E Coast Road",Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+1,9500,600,Carpet Area,Salt Lake City Sector 5,Kolkata,Unfurnished,Bachelors/Family,1,Contact Agent,1.0,2.0,Regular
+1,5000,300,Super Area,"Ramachandra Puram, NH 9",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,13000,1400,Super Area,"Mallampet, Outer Ring Road",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+3,20000,1065,Super Area,Washermanpet,Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,4.0,5.0,Regular
+3,62000,950,Carpet Area,Bhakti Park,Mumbai,Furnished,Bachelors/Family,3,Contact Agent,6.0,7.0,Regular
+1,8000,281,Carpet Area,Thiruvanmiyur,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+2,6000,900,Carpet Area,Rampally,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+2,8500,800,Super Area,Baguiati,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,4.0,5.0,Regular
+3,65000,1100,Carpet Area,"Raheja Heights, Malad East",Mumbai,Semi-Furnished,Bachelors,3,Contact Agent,9.0,20.0,Regular
+3,30000,2000,Super Area,Rohini Sector 15,Delhi,Unfurnished,Bachelors/Family,3,Contact Owner,0.0,2.0,Ground
+2,3500,500,Carpet Area,Konnagar,Kolkata,Unfurnished,Bachelors,1,Contact Owner,4.0,5.0,Regular
+1,9000,500,Super Area,"Miyapur, NH 9",Hyderabad,Unfurnished,Bachelors/Family,3,Contact Owner,3.0,3.0,Regular
+2,25000,750,Carpet Area,Karol Bagh,Delhi,Furnished,Bachelors,2,Contact Agent,1.0,4.0,Regular
+2,170000,1000,Carpet Area,Breach Candy,Mumbai,Furnished,Bachelors/Family,3,Contact Agent,5.0,9.0,Regular
+4,36000,2700,Carpet Area,"AGCR Enclave, Anand Vihar",Delhi,Semi-Furnished,Bachelors/Family,3,Contact Agent,2.0,3.0,Regular
+1,7000,650,Super Area,Rayasandra,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,5.0,Regular
+2,13000,550,Carpet Area,Chhattarpur Enclave,Delhi,Unfurnished,Bachelors,2,Contact Agent,1.0,4.0,Regular
+3,140000,1400,Carpet Area,"Insignia, Bandra Kurla Complex",Mumbai,Semi-Furnished,Family,3,Contact Agent,11.0,13.0,Regular
+2,23000,1100,Carpet Area,Gopalapuram,Chennai,Unfurnished,Bachelors,2,Contact Agent,1.0,2.0,Regular
+2,35000,650,Carpet Area,Nahur Gaothan,Mumbai,Unfurnished,Family,2,Contact Agent,5.0,7.0,Regular
+1,7000,500,Super Area,Baranagar,Kolkata,Unfurnished,Bachelors,2,Contact Owner,1.0,2.0,Regular
+2,7000,950,Super Area,Rampally,Hyderabad,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+3,45000,713,Carpet Area,"Prem Nagar, Patel Nagar",Delhi,Furnished,Bachelors/Family,3,Contact Owner,1.0,1.0,Regular
+3,120000,1200,Carpet Area,"Stellar Tower, Lokhandwala Complex",Mumbai,Furnished,Family,3,Contact Agent,14.0,18.0,Regular
+2,25000,700,Super Area,"Aminjikarai, PH Road",Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,23000,1300,Super Area,Bangalore,Bangalore,Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+1,7000,400,Carpet Area,Aya Nagar,Delhi,Semi-Furnished,Bachelors,1,Contact Owner,4.0,4.0,Regular
+1,24000,500,Carpet Area,Dattani Park,Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,7.0,Regular
+2,90000,800,Carpet Area,Vile Parle West,Mumbai,Furnished,Family,2,Contact Agent,5.0,6.0,Regular
+1,25000,500,Super Area,Ghatkopar West,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,8.0,Regular
+3,120000,1400,Super Area,"Avarsekar Heights, Worli",Mumbai,Unfurnished,Bachelors/Family,3,Contact Agent,10.0,32.0,Regular
+1,4500,450,Super Area,"Rabindra Pally, Keshtopur",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,80000,836,Carpet Area,"TATA Falcon Crest, Parel",Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,6.0,23.0,Regular
+3,150000,1092,Carpet Area,"Lodha The Park, Worli",Mumbai,Semi-Furnished,Family,3,Contact Agent,60.0,77.0,Regular
+2,4600,400,Carpet Area,Behala,Kolkata,Semi-Furnished,Bachelors,1,Contact Owner,3.0,3.0,Regular
+1,19000,490,Super Area,Bhandup East,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,8.0,Ground
+1,5500,30,Carpet Area,B-7 veer Singh colony Budh vihar phase 2 delhi,Delhi,Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,7500,500,Super Area,Basaveshwar Nagar,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+3,110000,1300,Carpet Area,Kalina,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,4.0,12.0,Regular
+2,7000,986,Carpet Area,Pranthik Society Library Road Bhadreswar,Kolkata,Unfurnished,Bachelors,1,Contact Owner,2.0,3.0,Regular
+1,18000,450,Carpet Area,Munirka,Delhi,Furnished,Bachelors/Family,1,Contact Agent,1.0,4.0,Regular
+2,12500,1000,Super Area,"Upparpally, Hyderabad Expressway",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,20000,600,Carpet Area,"Arjun Nagar, Safdarjung Enclave",Delhi,Semi-Furnished,Bachelors,2,Contact Agent,0.0,4.0,Ground
+2,12000,900,Super Area,Ashok Vihar Phase 2,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+1,8000,500,Carpet Area,"Tilak Nagar, Jayanagar, bannerghatta main Road",Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,15000,800,Carpet Area,Vadapalani,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,65000,710,Carpet Area,"Ajmera Bhakti Park, Bhakti Park",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,11.0,14.0,Regular
+2,15000,950,Super Area,Velachery,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,14000,930,Super Area,Langar Houz,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,5.0,5.0,Regular
+3,30000,1250,Carpet Area,Begur Road,Bangalore,Semi-Furnished,Bachelors,3,Contact Agent,15.0,18.0,Regular
+1,45000,450,Carpet Area,Lokhandwala Complex,Mumbai,Furnished,Family,2,Contact Agent,5.0,7.0,Regular
+2,12000,700,Carpet Area,BHEL,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,3.0,Regular
+3,8000,800,Super Area,Bansdroni,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+2,85000,900,Carpet Area,"Ruparel Ariana, Parel",Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,27.0,45.0,Regular
+3,98000,1233,Carpet Area,"Auris Serenity, Kanch Pada",Mumbai,Semi-Furnished,Bachelors/Family,4,Contact Agent,14.0,68.0,Regular
+1,8000,600,Super Area,Mahadevapura,Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+4,20000,1450,Super Area,Tiruvottiyur,Chennai,Semi-Furnished,Bachelors/Family,4,Contact Owner,3.0,4.0,Regular
+2,50000,850,Carpet Area,Film City,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Agent,10.0,23.0,Regular
+2,18500,650,Carpet Area,Freedom Fighters Enclave,Delhi,Unfurnished,Bachelors,2,Contact Owner,2.0,4.0,Regular
+1,12000,500,Super Area,Kondapur,Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Owner,4.0,5.0,Regular
+1,25000,350,Carpet Area,Ghatla,Mumbai,Furnished,Bachelors/Family,1,Contact Owner,2.0,17.0,Regular
+3,150000,1600,Carpet Area,JVPD Scheme,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,6.0,7.0,Regular
+2,20000,850,Super Area,Velachery,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+1,9000,450,Carpet Area,Salt Lake City Sector 2,Kolkata,Unfurnished,Bachelors,1,Contact Agent,0.0,2.0,Ground
+2,30000,1200,Super Area,Nanakaramguda,Hyderabad,Furnished,Bachelors/Family,2,Contact Owner,2.0,25.0,Regular
+2,12000,1300,Super Area,"Gandhamguda, Bairagiguda",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+2,15000,600,Super Area,"Murad Nagar, Lal Darwaza, Falaknuma Road",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,18000,1000,Super Area,"M C Layout, Vijayanagar, Magadi Road",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,12000,750,Super Area,Andal Nagar,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,16000,1281,Super Area,Padmanabha Nagar,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,5.0,Regular
+2,18000,1000,Super Area,Hebbal Kempapura,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+1,6500,650,Super Area,Joka,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+1,15000,200,Super Area,"DDA Flats Sarita Vihar, Sarita Vihar, Mathura Road",Delhi,Furnished,Bachelors/Family,1,Contact Owner,4.0,4.0,Regular
+2,6000,600,Super Area,"Vanasthalipuram, NH 9",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,4.0,Regular
+1,9000,500,Super Area,KK Nagar,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,14000,100,Super Area,Dwarka,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+3,170000,1150,Carpet Area,Bandra West,Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,8.0,12.0,Regular
+2,8500,720,Carpet Area,"Shrachi Village, Madhyam Gram",Kolkata,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,4.0,Regular
+1,9000,550,Carpet Area,sanath nagar Ashok colony,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,-1.0,2.0,Upper basement
+1,7500,500,Super Area,"Saroornagar, NH 9",Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+3,30000,1645,Carpet Area,"Electronic City Phase 2, Electronic City",Bangalore,Semi-Furnished,Bachelors/Family,3,Contact Agent,6.0,12.0,Regular
+1,9500,600,Super Area,Chhattarpur,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+1,23000,435,Carpet Area,Kandivali West,Mumbai,Semi-Furnished,Bachelors,2,Contact Agent,9.0,22.0,Regular
+2,23000,100,Super Area,Mansarover Garden,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+4,130000,1617,Carpet Area,"Auris Serenity, Kanch Pada",Mumbai,Semi-Furnished,Bachelors/Family,5,Contact Agent,15.0,58.0,Regular
+3,14000,1350,Carpet Area,"Gayatri Hills, Jubilee Hills",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+3,75000,1250,Carpet Area,"Laksharia Tower, Andheri West",Mumbai,Semi-Furnished,Family,3,Contact Agent,15.0,20.0,Regular
+3,25000,1600,Super Area,"Sanath Nagar, NH 9",Hyderabad,Furnished,Bachelors/Family,3,Contact Owner,2.0,5.0,Regular
+1,5000,500,Super Area,"Bydara Halli, Benson Town",Bangalore,Semi-Furnished,Family,1,Contact Owner,1.0,4.0,Regular
+2,40000,650,Super Area,Andheri West,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,4.0,Ground
+2,23999,610,Carpet Area,"Kannan Colony, Pazhavanthangal",Chennai,Furnished,Bachelors/Family,1,Contact Agent,2.0,4.0,Regular
+2,13500,550,Carpet Area,"Laxmi Nagar District Centre, Laxmi Nagar",Delhi,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,4.0,Regular
+1,7000,600,Super Area,Iyyappanthangal,Chennai,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,10000,540,Super Area,"Baljit Nagar, Patel Nagar",Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,4.0,Regular
+1,6500,350,Super Area,Langar Houz,Hyderabad,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,4.0,Regular
+2,6000,1250,Super Area,"Ambedkar Nagar-Boduppal, Secunderabad",Hyderabad,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+2,7500,900,Super Area,Pammal,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+3,55000,868,Carpet Area,"Orchid Suburbia, Bander Pakhadi",Mumbai,Unfurnished,Family,3,Contact Agent,9.0,21.0,Regular
+3,22000,1100,Carpet Area,Velachery,Chennai,Semi-Furnished,Bachelors,3,Contact Agent,4.0,4.0,Regular
+1,5500,375,Carpet Area,Dum Dum Metro,Kolkata,Unfurnished,Bachelors/Family,1,Contact Agent,1.0,2.0,Regular
+2,12000,985,Super Area,Oragadam Sriperumbudur,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,17.0,Regular
+2,7500,900,Carpet Area,Dum Dum Cantonment,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,12000,650,Super Area,Begumpet,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+3,16000,1000,Carpet Area,Ponniammanmedu,Chennai,Unfurnished,Bachelors,2,Contact Owner,1.0,3.0,Regular
+1,18000,330,Super Area,Antop Hill,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,20.0,22.0,Regular
+2,18000,1424,Super Area,kumari neo town,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,2.0,2.0,Regular
+2,16000,975,Carpet Area,Kovilambakkam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Agent,0.0,2.0,Ground
+1,6500,700,Super Area,"Electronic City Phase 2, Electronic City",Bangalore,Unfurnished,Bachelors,1,Contact Owner,1.0,4.0,Regular
+2,23000,850,Carpet Area,Choolaimedu,Chennai,Furnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,13000,450,Super Area,Arasankalani,Chennai,Unfurnished,Bachelors,1,Contact Owner,1.0,4.0,Regular
+1,13000,450,Carpet Area,"Lakkasandra, Wilson Garden, bannerghatta main road",Bangalore,Furnished,Bachelors/Family,1,Contact Owner,3.0,3.0,Regular
+4,42000,2700,Carpet Area,"Pushpanjali, Anand Vihar",Delhi,Semi-Furnished,Bachelors,4,Contact Agent,2.0,4.0,Regular
+2,9500,650,Carpet Area,in Kushaiguda,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,15000,830,Super Area,Mangadu,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,22000,1000,Super Area,Vasant Kunj,Delhi,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,5.0,Regular
+3,70000,1300,Carpet Area,Goregaon West,Mumbai,Unfurnished,Bachelors,3,Contact Agent,6.0,30.0,Regular
+2,9000,1000,Super Area,Hydershakote,Hyderabad,Unfurnished,Bachelors,2,Contact Owner,1.0,2.0,Regular
+2,12000,1000,Super Area,Nagole,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,65000,700,Carpet Area,Mahim,Mumbai,Furnished,Bachelors,2,Contact Agent,5.0,7.0,Regular
+2,16000,800,Super Area,"Lakdikapul, NH 9",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,10000,878,Super Area,Malkajgiri,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,4.0,Regular
+2,12000,600,Super Area,Vijay Enclave,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+2,12500,1315,Super Area,Aminpur,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+1,15000,275,Super Area,Borivali East,Mumbai,Unfurnished,Bachelors/Family,1,Contact Owner,3.0,7.0,Regular
+2,13000,1500,Carpet Area,"Saket, Secunderabad",Hyderabad,Unfurnished,Family,2,Contact Owner,0.0,1.0,Ground
+3,20000,1200,Carpet Area,"Ms Palya, Vidyaranyapura",Bangalore,Semi-Furnished,Bachelors,2,Contact Owner,0.0,1.0,Ground
+1,30000,560,Carpet Area,Ghatkopar East,Mumbai,Unfurnished,Bachelors,2,Contact Agent,2.0,4.0,Regular
+1,15000,70,Super Area,DS 19,Delhi,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,5500,200,Super Area,Jodhpur Park,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,38000,1274,Carpet Area,Kanakapura Road,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Agent,9.0,32.0,Regular
+2,14500,1400,Super Area,Dilshad Garden,Delhi,Unfurnished,Bachelors,1,Contact Owner,3.0,4.0,Regular
+1,5000,500,Carpet Area,BRAHMAPUR NEAR BANSDRONI,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,1.0,Ground
+1,35000,500,Super Area,Powai,Mumbai,Semi-Furnished,Bachelors/Family,2,Contact Owner,7.0,23.0,Regular
+2,30000,1100,Carpet Area,Hsr Layout,Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Agent,2.0,5.0,Regular
+3,40000,180,Carpet Area,Janakpuri,Delhi,Unfurnished,Bachelors,3,Contact Agent,0.0,4.0,Ground
+2,8000,900,Carpet Area,"Beeramguda, Ramachandra Puram, NH 9",Hyderabad,Semi-Furnished,Bachelors,2,Contact Owner,0.0,2.0,Ground
+1,8000,500,Super Area,Sadasiva Nagar Madipakkam,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,1.0,Regular
+1,11500,450,Carpet Area,"Bhogal, Jangpura",Delhi,Semi-Furnished,Bachelors,1,Contact Owner,3.0,4.0,Regular
+1,40000,500,Super Area,"Manavsthal, Andheri East",Mumbai,Furnished,Bachelors/Family,2,Contact Owner,13.0,14.0,Regular
+2,7000,780,Carpet Area,Kalavakkam,Chennai,Unfurnished,Family,2,Contact Owner,5.0,14.0,Regular
+1,4500,450,Super Area,Nelamangala,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,3.0,Ground
+2,10500,600,Super Area,Kodichikkanahalli Main Road,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,3.0,5.0,Regular
+2,35000,1109,Super Area,"Adyar, Thiruvanmiyur, Chennai",Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,3.0,3.0,Regular
+1,12000,650,Super Area,Triplicane,Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,12000,1000,Super Area,Upperpally,Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,5.0,6.0,Regular
+2,5000,392,Super Area,Jadavpur,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,10000,1000,Super Area,"Ilyas Nagar, Kumaraswamy Layout",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,3.0,Regular
+3,90000,967,Carpet Area,"Romell Aether, Goregaon East",Mumbai,Furnished,Bachelors/Family,3,Contact Agent,14.0,33.0,Regular
+2,7500,675,Super Area,Dum Dum,Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,20000,1000,Super Area,Thiruvanmiyur,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,1.0,Ground
+3,22000,1100,Super Area,Porur,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,2.0,Ground
+1,40000,450,Carpet Area,"Ajmera Bhakti Park, Bhakti Park",Mumbai,Semi-Furnished,Bachelors/Family,1,Contact Agent,8.0,13.0,Regular
+2,10000,110,Carpet Area,Kengeri,Bangalore,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,1.0,Regular
+2,8000,800,Carpet Area,Vip Road,Kolkata,Unfurnished,Bachelors,1,Contact Owner,0.0,4.0,Ground
+2,30000,600,Carpet Area,"Gokul Apartment, Evershine Nagar",Mumbai,Unfurnished,Bachelors/Family,2,Contact Agent,2.0,5.0,Regular
+2,10000,650,Super Area,Vandanapuri colony,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,3.0,5.0,Regular
+1,5500,600,Carpet Area,Hesaraghatta Main Road,Bangalore,Unfurnished,Bachelors,1,Contact Owner,1.0,2.0,Regular
+1,6500,350,Carpet Area,Dhakuria,Kolkata,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,2.0,Regular
+2,10000,700,Super Area,Nanmangalam,Chennai,Semi-Furnished,Bachelors/Family,2,Contact Owner,0.0,3.0,Ground
+2,15000,800,Super Area,Mehdipatnam,Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,6500,800,Carpet Area,"Chak Thakurani, Thakurpukur",Kolkata,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,15000,600,Carpet Area,Shilphata,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,18.0,28.0,Regular
+3,25000,2000,Super Area,"Kattupakkam, PH Road",Chennai,Semi-Furnished,Bachelors/Family,3,Contact Owner,1.0,3.0,Regular
+1,18500,300,Carpet Area,JL Tambe Nagar,Mumbai,Unfurnished,Bachelors,1,Contact Owner,3.0,4.0,Regular
+1,15000,600,Carpet Area,"A Narayanapura, Mahadevapura",Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Agent,5.0,5.0,Regular
+2,9500,1050,Super Area,"Bollaram, Outer Ring Road",Hyderabad,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,3.0,Regular
+2,10500,1080,Super Area,Ponmar,Chennai,Unfurnished,Bachelors/Family,2,Contact Owner,1.0,2.0,Regular
+1,26500,450,Carpet Area,"Vasant Sagar, Thakur Village, Kandivali East",Mumbai,Furnished,Family,2,Contact Agent,5.0,8.0,Regular
+2,12000,750,Carpet Area,Dwarka Mor,Delhi,Semi-Furnished,Bachelors,2,Contact Owner,1.0,3.0,Regular
+3,27000,1200,Super Area,DS 19,Delhi,Semi-Furnished,Family,2,Contact Owner,10.0,10.0,Regular
+2,8000,800,Super Area,"Tambaram, GST Road",Chennai,Unfurnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,12000,600,Super Area,"Shamanna Garden, Wilson Garden",Bangalore,Unfurnished,Bachelors/Family,1,Contact Owner,2.0,3.0,Regular
+1,11000,450,Carpet Area,Krishna Reddy Layout -Domlur,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Agent,4.0,4.0,Regular
+2,9000,700,Carpet Area,"Tambaram West, Tambaram, Chennai Bypass Road",Chennai,Semi-Furnished,Bachelors,2,Contact Owner,1.0,4.0,Regular
+1,6000,300,Carpet Area,Tiljala Road,Kolkata,Unfurnished,Bachelors/Family,1,Contact Agent,0.0,1.0,Ground
+2,50000,750,Super Area,D.N. Nagar,Mumbai,Unfurnished,Bachelors/Family,2,Contact Owner,0.0,5.0,Ground
+2,11000,840,Super Area,"Dooravani Nagar, Dooravani Nagar",Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+3,8000,1100,Carpet Area,Jubilee Hills,Hyderabad,Semi-Furnished,Bachelors/Family,1,Contact Agent,2.0,5.0,Regular
+3,78000,1073,Carpet Area,"Raheja Ridgewood, Goregaon East",Mumbai,Semi-Furnished,Bachelors/Family,3,Contact Agent,8.0,20.0,Regular
+2,8000,900,Super Area,"Uppal, NH 2 2",Hyderabad,Furnished,Bachelors/Family,1,Contact Owner,0.0,2.0,Ground
+2,13000,700,Super Area,"Vinayakanagar, Hebbal",Bangalore,Semi-Furnished,Bachelors/Family,2,Contact Owner,1.0,4.0,Regular
+2,15000,1095,Super Area,"Gundlapochampally, Outer Ring Road",Hyderabad,Semi-Furnished,Bachelors/Family,2,Contact Owner,4.0,5.0,Regular
+2,10000,55,Super Area,Dwarka Sector 8,Delhi,Unfurnished,Bachelors/Family,2,Contact Owner,2.0,4.0,Regular
+2,20000,300,Super Area,Nagarathpete,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,1.0,3.0,Regular
+2,10000,1200,Super Area,Jogupalya,Bangalore,Semi-Furnished,Bachelors/Family,1,Contact Owner,0.0,4.0,Ground
