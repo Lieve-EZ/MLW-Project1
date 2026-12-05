@@ -24,7 +24,7 @@ MLW Project1/
 |   |   |-- 01_median_baseline.ipynb
 |   |   |-- 02_linear_regression.ipynb
 |   |   |-- 03_random_forest.ipynb
-|   |   `-- 04_extra_trees.ipynb
+|   |   `-- 04_gradient_boosting.ipynb
 |   `-- 03_compare_and_evaluate.ipynb     Compare candidates and test the winner
 `-- reports/
     |-- eda/                               Charts from data exploration

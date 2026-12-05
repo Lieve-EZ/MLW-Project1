@@ -1,7 +1,7 @@
 {
-  "selected_model": "random_forest",
+  "selected_model": "gradient_boosting",
   "selection_rule": "lowest out-of-fold RMSE",
-  "validation_rmse_inr": 11375.39746052241,
+  "validation_rmse_inr": 11055.756191462558,
   "holdout_rows": 864,
   "model_file_saved": false
 }
