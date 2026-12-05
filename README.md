@@ -22,7 +22,7 @@ MLW Project1/
 |   |   |-- 01_median_baseline.ipynb
 |   |   |-- 02_linear_regression.ipynb
 |   |   |-- 03_random_forest.ipynb
-|   |   `-- 04_extra_trees.ipynb
+|   |   `-- 04_gradient_boosting.ipynb
 |   `-- 03_compare_and_evaluate.ipynb    # Compare, select, and evaluate
 `-- reports/
     |-- eda/                              # EDA charts
@@ -52,8 +52,21 @@ Open and run notebooks in numeric order, from top to bottom. In VS Code, select 
 1. `00_eda_and_cleaning`: checks data quality, summarizes features, plots the rent distribution and city patterns, then saves a cleaned CSV. The source remains in `data/raw/` unchanged.
 2. `01_preprocessing_and_outliers`: parses floor information and screens rent outliers within each city using the 1.5 x IQR fences, then saves model-ready data.
 3. `02_prepare_train_test`: writes one repeatable 80/20 split. Model notebooks share the training CSV; the holdout is reserved for the final evaluation.
-4. Run each notebook inside `notebooks/models/`. Each one compares its model using the same five cross-validation folds and writes only out-of-fold predictions.
-5. `03_compare_and_evaluate`: compares MAE, MSE, RMSE, and R-squared, selects the lowest-RMSE model, retrains that model in memory, and evaluates it on the untouched holdout. It saves reports and plots, not a model file.
+4. Run the model notebooks inside `notebooks/models/`. Each notebook:
+   - loads the same processed training data;
+   - handles missing values and encodes categorical features;
+   - uses the same five shuffled cross-validation folds;
+   - saves out-of-fold rent predictions in `reports/predictions/`.
+5. `03_compare_and_evaluate`: compares MAE, MSE, RMSE, and R-squared, selects the lowest-RMSE model, retrains that model on the full training split, and evaluates it on the untouched holdout. It saves reports and plots, not a model file.
+
+## Models used
+
+| Notebook | Model | Brief explanation | When it is useful |
+| `02_linear_regression.ipynb` | Linear regression | Learns a weighted, approximately linear relationship between the prepared property features and monthly rent. Numeric values are scaled and categorical values are one-hot encoded. | Gives a straightforward, interpretable starting model for detecting broad trends. |
+| `03_random_forest.ipynb` | Random forest | Builds and averages many decision trees trained on random subsets of the data and features. | Captures nonlinear relationships and interactions without requiring an explicit feature formula. |
+| `04_gradient_boosting.ipynb` | Gradient boosting | Builds shallow decision trees sequentially, where each new tree corrects errors made by the previous trees. | Often produces strong predictive performance on structured tabular data. |
+
+All four model stages use the same five shuffled training folds, so differences in predictions are mainly due to the model rather than to a different split.
 
 ## Evaluation guide
 
