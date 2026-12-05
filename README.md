@@ -19,18 +19,18 @@ MLW Project1/
 |   |-- 01_preprocessing_and_outliers.ipynb # Engineer features and screen outliers
 |   |-- 02_prepare_train_test.ipynb       # Create repeatable data split
 |   |-- models/
-|   |   |-- 01_median_baseline.ipynb
 |   |   |-- 02_linear_regression.ipynb
 |   |   |-- 03_random_forest.ipynb
 |   |   `-- 04_gradient_boosting.ipynb
 |   `-- 03_compare_and_evaluate.ipynb    # Compare, select, and evaluate
 `-- reports/
     |-- eda/                              # EDA charts
-    |-- predictions/                     # Out-of-fold prediction CSVs by model
-    |-- figures/                          # Evaluation and interpretation charts
+    |-- predictions/                     # Three out-of-fold prediction CSVs
+    |-- figures/                          # Gradient boosting holdout and importance charts
     |-- outlier_summary.csv               # Outlier counts by city
-    |-- model_metrics.csv                 # Validation metrics
-    |-- final_test_metrics.csv            # Final holdout metrics
+    |-- model_metrics.csv                 # Ranked five-fold validation metrics
+    |-- final_test_metrics.csv            # Gradient boosting holdout metrics
+    |-- best_model_permutation_importance.csv # Holdout feature importance
     `-- best_model.json                  # Selection rule and model name
 ```
 
@@ -62,11 +62,30 @@ Open and run notebooks in numeric order, from top to bottom. In VS Code, select 
 ## Models used
 
 | Notebook | Model | Brief explanation | When it is useful |
+|---|---|---|---|
 | `02_linear_regression.ipynb` | Linear regression | Learns a weighted, approximately linear relationship between the prepared property features and monthly rent. Numeric values are scaled and categorical values are one-hot encoded. | Gives a straightforward, interpretable starting model for detecting broad trends. |
 | `03_random_forest.ipynb` | Random forest | Builds and averages many decision trees trained on random subsets of the data and features. | Captures nonlinear relationships and interactions without requiring an explicit feature formula. |
 | `04_gradient_boosting.ipynb` | Gradient boosting | Builds shallow decision trees sequentially, where each new tree corrects errors made by the previous trees. | Often produces strong predictive performance on structured tabular data. |
 
-All four model stages use the same five shuffled training folds, so differences in predictions are mainly due to the model rather than to a different split.
+All three model stages use the same five shuffled training folds, so differences in predictions are mainly due to the model rather than to a different split.
+
+## Model scores
+
+### Five-fold out-of-fold validation
+
+| Rank | Model | MAE (INR) | MSE | RMSE (INR) | R-squared |
+|---:|---|---:|---:|---:|---:|
+| 1 | Gradient boosting | 6,168.83 | 122,229,744.97 | 11,055.76 | 0.8196 |
+| 2 | Random forest | 6,192.35 | 129,399,667.38 | 11,375.40 | 0.8091 |
+| 3 | Linear regression | 8,644.89 | 206,561,177.47 | 14,372.24 | 0.6952 |
+
+The gradient boosting model has the lowest cross-validation RMSE and is the selected model.
+
+### Untouched 864-row holdout
+
+| Model | MAE (INR) | MSE | RMSE (INR) | R-squared |
+|---|---:|---:|---:|---:|
+| Gradient boosting | 6,351.79 | 124,981,580.17 | 11,179.52 | 0.8415 |
 
 ## Evaluation guide
 
