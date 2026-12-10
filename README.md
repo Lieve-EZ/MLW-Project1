@@ -21,11 +21,13 @@ MLW Project1/
 |   |-- models/
 |   |   |-- 02_linear_regression.ipynb
 |   |   |-- 03_random_forest.ipynb
-|   |   `-- 04_gradient_boosting.ipynb
+|   |   |-- 04_gradient_boosting.ipynb
+|   |   |-- 05_svr.ipynb
+|   |   `-- 06_knn.ipynb
 |   `-- 03_compare_and_evaluate.ipynb    # Compare, select, and evaluate
 `-- reports/
     |-- eda/                              # EDA charts
-    |-- predictions/                     # Three out-of-fold prediction CSVs
+    |-- predictions/                     # Out-of-fold prediction CSVs
     |-- figures/                          # Gradient boosting holdout and importance charts
     |-- outlier_summary.csv               # Outlier counts by city
     |-- model_metrics.csv                 # Ranked five-fold validation metrics
@@ -66,8 +68,10 @@ Open and run notebooks in numeric order, from top to bottom. In VS Code, select 
 | `02_linear_regression.ipynb` | Linear regression | Learns a weighted, approximately linear relationship between the prepared property features and monthly rent. Numeric values are scaled and categorical values are one-hot encoded. | Gives a straightforward, interpretable starting model for detecting broad trends. |
 | `03_random_forest.ipynb` | Random forest | Builds and averages many decision trees trained on random subsets of the data and features. | Captures nonlinear relationships and interactions without requiring an explicit feature formula. |
 | `04_gradient_boosting.ipynb` | Gradient boosting | Builds shallow decision trees sequentially, where each new tree corrects errors made by the previous trees. | Often produces strong predictive performance on structured tabular data. |
+| `05_svr.ipynb` | Support vector regression | Uses an RBF kernel to learn nonlinear patterns after the shared numeric and categorical preprocessing. | Useful for smooth nonlinear relationships in scaled feature space. |
+| `06_knn.ipynb` | K-nearest neighbors | Predicts rent from the distance-weighted values of the 15 nearest prepared listings. | Uses local similarity in the scaled and encoded feature space. |
 
-All three model stages use the same five shuffled training folds, so differences in predictions are mainly due to the model rather than to a different split.
+All model stages use the same five shuffled training folds, so differences in predictions are mainly due to the model rather than to a different split.
 
 ## Model scores
 
@@ -77,7 +81,9 @@ All three model stages use the same five shuffled training folds, so differences
 |---:|---|---:|---:|---:|---:|
 | 1 | Gradient boosting | 6,168.83 | 122,229,744.97 | 11,055.76 | 0.8196 |
 | 2 | Random forest | 6,192.35 | 129,399,667.38 | 11,375.40 | 0.8091 |
-| 3 | Linear regression | 8,644.89 | 206,561,177.47 | 14,372.24 | 0.6952 |
+| 3 | K-nearest neighbors | 7,022.29 | 169,146,298.81 | 13,005.63 | 0.7504 |
+| 4 | Linear regression | 8,644.89 | 206,561,177.47 | 14,372.24 | 0.6952 |
+| 5 | Support vector regression | 10,280.78 | 532,162,572.16 | 23,068.65 | 0.2148 |
 
 The gradient boosting model has the lowest cross-validation RMSE and is the selected model.
 
