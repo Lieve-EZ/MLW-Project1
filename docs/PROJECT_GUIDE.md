@@ -24,7 +24,9 @@ MLW Project1/
 |   |   |-- 01_median_baseline.ipynb
 |   |   |-- 02_linear_regression.ipynb
 |   |   |-- 03_random_forest.ipynb
-|   |   `-- 04_gradient_boosting.ipynb
+|   |   |-- 04_gradient_boosting.ipynb
+|   |   |-- 05_svr.ipynb
+|   |   `-- 06_knn.ipynb
 |   `-- 03_compare_and_evaluate.ipynb     Compare candidates and test the winner
 `-- reports/
     |-- eda/                               Charts from data exploration
@@ -43,7 +45,7 @@ All analysis and model code stays in Jupyter notebooks. No Python modules or sav
 1. Run `00_eda_and_cleaning.ipynb` to inspect data quality and save `data/interim/rent_clean.csv`.
 2. Run `01_preprocessing_and_outliers.ipynb` to parse `Floor`, report city-specific rent outliers, and save `data/processed/rent_model_ready.csv`.
 3. Run `02_prepare_train_test.ipynb` to create the training and holdout CSVs. Do not edit the holdout while comparing candidates.
-4. Run the four notebooks inside `notebooks/models/` one at a time. Each makes out-of-fold predictions on the same training rows and saves one CSV in `reports/predictions/`.
+4. Run the model notebooks inside `notebooks/models/` one at a time. Each makes out-of-fold predictions on the same training rows and saves one CSV in `reports/predictions/`. The set includes linear regression, random forest, gradient boosting, support vector regression, and K-nearest neighbors.
 5. Run `03_compare_and_evaluate.ipynb` to rank candidates by cross-validation RMSE, select one, and evaluate that winner on the untouched holdout.
 
 ## Why the steps are separate
